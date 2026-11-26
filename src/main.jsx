@@ -20,13 +20,13 @@ const speakers = [
   {
     id: 2,
     name: "Dr. Danny Schott",
-    role: "Senior Researcher, Virtual and Augmented Reality Group · OVGU",
-    talk: "Talk title TBA",
+    role: "Postdoctoral Researcher, Virtual and Augmented Reality Group · OVGU",
+    talk: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators",
     date: "8 December 2026 · 11:00–12:00",
     confirmed: true,
     image: "./images/speakers/danny-schott-refined.jpg",
     profile: "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
-    bio: "Danny Schott is a Senior Researcher in the Virtual and Augmented Reality Group at OVGU. His interdisciplinary work brings together interaction design, mixed reality, intelligent systems, and human–computer interaction. He develops spatial and experiential technologies that make complex medical and scientific information easier to understand."
+    bio: "Dr.-Ing. Danny Schott is a postdoctoral researcher in the Virtual and Augmented Reality Group at Otto von Guericke University Magdeburg. His research brings together interaction design, extended reality and artificial intelligence to develop immersive learning and training environments for medical education."
   },
   {
     id: 3,
@@ -82,6 +82,15 @@ const speakers = [
     image: "./images/speakers/luca-simeoni-refined.jpg",
     profile: "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
     bio: "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He investigates the molecular mechanisms that govern immune-cell signalling and activation, particularly in T cells. His work also explores therapeutic immune-cell engineering and strategies for modulating immune responses."
+  },
+  {
+    id: 8,
+    name: "Stephan Fricke",
+    role: "University Hospital Magdeburg",
+    talk: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
+    date: "7 December 2026 · 17:30–17:50",
+    confirmed: true,
+    bio: "Stephan Fricke’s presentation focuses on human-centred AI in CAR T-cell therapy and supporting clinical decisions under uncertainty."
   }
 ];
 
@@ -92,8 +101,9 @@ const schedule = [
       { time: "13:00 – 14:00", type: "session", title: "Welcome", speaker: "Prof. Dr.-Ing. Ernesto W. De Luca" },
       { time: "14:00 – 15:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Fabio Cavaliere" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
+      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Francesco Paolo Casale · Helmholtz Munich · Online" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
-      { time: "17:30 – 18:30", type: "talk", title: "Talk title TBA", speaker: "Francesco Paolo Casale · Helmholtz Munich" },
+      { time: "17:30 – 17:50", type: "talk", title: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Stephan Fricke" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
@@ -103,7 +113,7 @@ const schedule = [
       { time: "08:00 – 09:00", type: "break", title: "Welcome Coffee" },
       { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
       { time: "10:00 – 11:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. Luca Simeoni" },
-      { time: "11:00 – 12:00", type: "talk", title: "Talk title TBA", speaker: "Dr. Danny Schott" },
+      { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "13:00 – 14:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Gabriele Arcidiacono" },
       { time: "14:00 – 15:00", type: "talk", title: "Talk title TBA", speaker: "Dipl.-Inf. Lars Dornheim" },
