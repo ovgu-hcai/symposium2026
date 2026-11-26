@@ -15,7 +15,7 @@ const speakers = [
     talk: "Talk title TBA",
     date: "Date and time TBA",
     confirmed: true,
-    bio: "Celina Messner leads conversational AI product development at HASOMED, where she works on solutions for therapy and patient care."
+    bio: "Celina Messner is Head of Product for Conversational AI at HASOMED. Her work focuses on conversational AI solutions for therapy and patient care. She brings a product development perspective to the application of AI in healthcare."
   },
   {
     id: 2,
@@ -90,7 +90,7 @@ const speakers = [
     talk: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
     date: "7 December 2026 · 17:30–17:50",
     confirmed: true,
-    bio: "Stephan Fricke’s presentation focuses on human-centred AI in CAR T-cell therapy and supporting clinical decisions under uncertainty."
+    bio: "Stephan Fricke is affiliated with University Hospital Magdeburg. His symposium contribution explores human-centred AI in CAR T-cell therapy. He addresses the role of AI in supporting clinical decisions under uncertainty."
   }
 ];
 
