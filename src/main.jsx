@@ -11,11 +11,12 @@ const speakers = [
   {
     id: 1,
     name: "Celina Messner",
-    role: "Head of Product, Conversational AI · HASOMED GmbH",
+    profile: "https://de.linkedin.com/in/celinamessner",
+    role: "Head of Product, Conversational AI · HealthyCloud GmbH (HASOMED Group)",
     talk: "Talk title TBA",
     date: "Date and time TBA",
     confirmed: true,
-    bio: "Celina Messner is Head of Product for Conversational AI at HASOMED. Her work focuses on conversational AI solutions for therapy and patient care. She brings a product development perspective to the application of AI in healthcare."
+    bio: "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on conversational AI solutions for therapy and patient care. She brings a product development perspective to the application of AI in healthcare."
   },
   {
     id: 2,
@@ -85,12 +86,13 @@ const speakers = [
   },
   {
     id: 8,
-    name: "Stephan Fricke",
-    role: "University Hospital Magdeburg",
+    name: "Prof. Dr. med. habil. Stephan Fricke",
+    profile: "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
+    role: "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
     talk: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
     date: "7 December 2026 · 17:30–17:50",
     confirmed: true,
-    bio: "Stephan Fricke is affiliated with University Hospital Magdeburg. His symposium contribution explores human-centred AI in CAR T-cell therapy. He addresses the role of AI in supporting clinical decisions under uncertainty."
+    bio: "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice."
   }
 ];
 
@@ -103,7 +105,7 @@ const schedule = [
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Francesco Paolo Casale · Helmholtz Munich · Online" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
-      { time: "17:30 – 17:50", type: "talk", title: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Stephan Fricke" },
+      { time: "17:30 – 17:50", type: "talk", title: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
