@@ -136,7 +136,7 @@ const organisers = [
   { group: "Local Organising Committee", name: "M.Sc. Oleeviya Babu Poikarayil", role: "PhD Student · HCAI, OVGU", image: "./images/organisers/oleeviya.jpg", email: "oleeviya.babu@ovgu.de", website: "https://hcai.ovgu.de/dtdh/de/Team/Wissenschaftliche+Mitarbeiter/Oleeviya-p-957.html" },
   { group: "Staff", name: "B.Sc. Gavin Rony Correia", role: "", image: "./images/organisers/gavin.jpeg", email: "gavin.correia@gei.de", website: "https://www.hcai.ovgu.de/" },
   { group: "Staff", name: "B.Sc. Shivnandini Ravikumar Chinnannvar", role: "", image: "./images/organisers/shivnandini.jpeg", email: "shivnandini.chinnannvar@gei.de", website: "https://www.hcai.ovgu.de/" },
-  { group: "Staff", name: "B.Sc. Yashashwini Sidramappa Awate", role: "", image: "./images/organisers/yashashwini-awate.jpg", email: "yashashwini.awate@st.ovgu.de", website: "https://de.linkedin.com/in/yashashwini-awate-b2abb4227" }
+  { group: "Staff", name: "B.Sc. Yashashwini Sidramappa Awate", role: "", image: "./images/organisers/yashashwini-awate.jpg", email: "yashashwini.awate@ovgu.de", website: "https://de.linkedin.com/in/yashashwini-awate-b2abb4227" }
 ];
 
 const topics = ["Responsible AI", "Explainable AI", "Bias & Fairness", "Legal AI", "Personalised Interfaces", "Information Ethics", "Privacy & Safety", "Human-Centred AI"];
