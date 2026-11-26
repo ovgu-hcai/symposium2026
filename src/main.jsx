@@ -11,6 +11,7 @@ const speakers = [
   {
     id: 1,
     name: "Celina Messner",
+    image: "./images/speakers/celina-messner.png",
     profile: "https://de.linkedin.com/in/celinamessner",
     role: "Head of Product, Conversational AI · HealthyCloud GmbH (HASOMED Group)",
     talk: "Talk title TBA",
@@ -87,6 +88,7 @@ const speakers = [
   {
     id: 8,
     name: "Prof. Dr. med. habil. Stephan Fricke",
+    image: "./images/speakers/stephan-fricke.png",
     profile: "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
     role: "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
     talk: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
