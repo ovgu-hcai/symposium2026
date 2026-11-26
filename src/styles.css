@@ -168,3 +168,10 @@ footer{padding:70px 0 25px;position:relative;z-index:2}.footer-top{display:flex;
 .organiser-card:hover .organiser-photo--contain img {
   transform: none;
 }
+
+/* Fill the existing portrait frames for the two supplied headshots. */
+.confirmed-card .speaker-photo img[src$="celina-messner.png"],
+.confirmed-card .speaker-photo img[src$="stephan-fricke.png"] {
+  object-fit: cover !important;
+  object-position: center bottom !important;
+}
