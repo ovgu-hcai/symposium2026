@@ -25,7 +25,7 @@
       "location": "Magdeburg, Germany",
       "affiliation": "HASOMED GmbH",
       "role": "Head of Product, Conversational AI",
-      "bioNotes": "Leads conversational AI product development for therapy and patient care at HASOMED.",
+      "bioNotes": "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on developing conversational AI solutions for therapy and patient care.",
       "profileUrl": null,
       "portraitUrl": null,
       "proposedSchedule": {
@@ -43,7 +43,7 @@
       "location": "Magdeburg, Germany",
       "affiliation": "Otto von Guericke University Magdeburg",
       "role": "Senior Researcher, Virtual and Augmented Reality Group",
-      "bioNotes": "Interdisciplinary researcher working at the intersection of interaction design, mixed reality, intelligent systems, and human-computer interaction.",
+      "bioNotes": "Danny Schott is a postdoctoral researcher in OVGU’s Virtual and Augmented Reality Group. His work combines interaction design, extended reality and AI to develop immersive learning environments for medical education.",
       "profileUrl": "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
       "portraitUrl": "/symposium2026/images/speakers/danny-schott-refined.jpg",
       "proposedSchedule": {
@@ -61,7 +61,7 @@
       "location": "Magdeburg, Germany",
       "affiliation": "Otto von Guericke University Magdeburg / University Hospital Magdeburg",
       "role": "Director, University Clinic for Kidney and Hypertension Diseases, Diabetology and Endocrinology",
-      "bioNotes": "Professor Mertens is the Director of the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at the Otto-von-Guericke University Magdeburg. His expertise ranges from clinical trial performance to basic science, the study of autoimmune disease to inflammatory glomerular scarring. Besides his position as head of the clinic since 2009 he serves as Fachkollegiat of the DFG. His team has set up a program to explore innovative steps towards early diagnosis of nerve damage pattern, a common sequelae of diabetes and the elderly patients. His journey has taken unexpected paths, especially regarding the computation of sensor derived data collected from the feet. In the last years he has set up decision support systems that are build around a gamification platform. This allows to derive a plethora of data to predict frailty, determine the actual nerve health status and the cognition of patients. His group is empowered by AI experts and programmers, medical doctors and clinician scientists. Overall his group wishes to advance the translational aspects of machine learning algorithms.",
+      "bioNotes": "Peter Mertens directs the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg. His team combines machine learning and sensor-based decision support to assess nerve health and predict frailty.",
       "profileUrl": "https://www.ovgu.de/Mertens.html",
       "portraitUrl": "/symposium2026/images/speakers/peter-mertens-refined.jpg",
       "proposedSchedule": {
@@ -108,7 +108,7 @@
       "location": "Magdeburg, Germany",
       "affiliation": "Otto von Guericke University Magdeburg",
       "role": "Professor and Head, Chair of Medical Systems Engineering",
-      "bioNotes": "Medical physicist working on medical imaging, radiation protection, and systems engineering, with a focus on improving diagnostic information while reducing patient exposure.",
+      "bioNotes": "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research covers medical imaging, radiation protection and intelligent healthcare systems to improve diagnostic information and patient care.",
       "profileUrl": "https://www.lms.ovgu.de/lms/en/Group+Members/Head+of+the+group/Prof_+Dr_+rer_+nat_+Christoph+Hoeschen-p-40.html",
       "portraitUrl": "/symposium2026/images/speakers/christoph-hoeschen-refined.jpg",
       "proposedSchedule": {
@@ -168,7 +168,7 @@
       "location": "Magdeburg, Germany",
       "affiliation": "Otto von Guericke University Magdeburg, Institute of Clinical Immunology and Cell Therapeutics",
       "role": "Research Group Leader, Institute of Immunology",
-      "bioNotes": "Immunology researcher focused on molecular mechanisms of immune-cell signaling and activation, particularly T-cell biology and immune regulation.",
+      "bioNotes": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He studies T-cell signalling, immune-cell activation and therapeutic strategies for modulating immune responses.",
       "profileUrl": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
       "portraitUrl": "/symposium2026/images/speakers/luca-simeoni-refined.jpg",
       "proposedSchedule": {
@@ -187,7 +187,7 @@
       "location": "Leioa, Spain",
       "affiliation": "Achucarro Basque Center for Neuroscience",
       "role": "Senior Researcher, Laboratory of Human Biomodels in Brain Pathologies",
-      "bioNotes": "Neuroscience researcher studying brain pathology and neurodegeneration, including Parkinson's disease, cerebral ischemia, astrocyte biology, and human brain models.",
+      "bioNotes": "Fabio Cavaliere is a neuroscientist at the Achucarro Basque Center for Neuroscience. He studies neurodegeneration and uses human biomodels and brain organoids to investigate disease mechanisms and therapeutic possibilities.",
       "profileUrl": "https://research.science.eus/investigadores/190893/detalle?lang=en",
       "portraitUrl": "/symposium2026/images/speakers/fabio-cavaliere-refined.jpg",
       "proposedSchedule": {
@@ -205,7 +205,7 @@
       "verificationStatus": "organizer-supplied",
       "affiliation": "Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
       "role": "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
-      "bioNotes": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice.",
+      "bioNotes": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research focuses on translating cell and gene therapies, including CAR T-cell therapeutics, into clinical practice.",
       "portraitUrl": "/symposium2026/images/speakers/stephan-fricke.png",
       "profileUrl": "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
       "talkTitle": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
@@ -243,11 +243,10 @@
       "verificationStatus": "organizer-supplied",
       "affiliation": "Human Technopole, Milan, Italy · Helmholtz Munich, Munich, Germany · Faculty of Informatics, Technical University of Munich, Garching, Germany",
       "role": "Senior Research Group Leader · Human Technopole; Principal Investigator · Helmholtz Munich",
-      "bioNotes": "Paolo Casale is a Senior Research Group Leader at Human Technopole in Milan and a Principal Investigator at Helmholtz Munich. His research develops AI methods that integrate human genetics and multimodal biological data to study disease mechanisms across biological scales.\n\nHe has led his research group at Helmholtz Munich since founding it in 2022 and joined Human Technopole in September 2026. Previously, he led an interdisciplinary team at insitro in the San Francisco Bay Area and conducted postdoctoral research in AI for biology at Microsoft Research in Boston. He holds a PhD in human genetics and statistical modelling from the University of Cambridge and EMBL-EBI, following training in physics at the University of Naples Federico II.",
+      "bioNotes": "Paolo Casale is a Senior Research Group Leader at Human Technopole and a Principal Investigator at Helmholtz Munich. He develops AI methods combining human genetics and multimodal biological data to study disease mechanisms.",
       "portraitUrl": null,
       "profileUrl": null,
       "talkTitle": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
-      "abstract": "Understanding how genetic variation leads to human disease requires phenotypes that capture biology at multiple scales, from tissue morphology to an individual’s overall health. In this talk, I will discuss how artificial intelligence can help derive such quantitative phenotypes from complex biomedical data and connect them to disease genetics.\n\nI will first show how representations learned from medical images can be combined with genetic association studies to identify and interpret genetic effects on tissue and organ morphology. Using examples from histology and retinal imaging, I will illustrate how these approaches can reveal disease-relevant genetic loci and provide interpretable views of their phenotypic consequences in tissues and organs [1, 2].\n\nI will then extend this perspective to individual health, presenting RisQ, a multimodal framework that learns shared structure in disease risk across hundreds of diseases and prediction horizons from biobank-scale data. These representations support disease prediction while providing quantitative phenotypes for genetic discovery [3].\n\nTogether, these examples illustrate how AI can expand the phenotypic space available to human genetics, moving beyond prediction towards an interpretable understanding of human disease biology.\n\n[1] Chaudhary S, et al. HistoGWAS: an AI-enabled framework for automated genetic analysis of tissue phenotypes in histology cohorts. Genome Biology. 2026.\n[2] Shilova L, et al. REECAP: Contrastive learning of retinal aging reveals genetic loci linking morphology to eye disease. medRxiv. 2025.\n[3] Hager P, et al. Learning the shared structure of human health across diseases, modalities, and time. medRxiv. 2026.",
       "proposedSchedule": {
         "date": "2026-12-07",
         "time": "15:30",

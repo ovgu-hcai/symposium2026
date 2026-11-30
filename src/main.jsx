@@ -17,7 +17,7 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/fabio-cavaliere-refined.jpg",
     "profile": "https://research.science.eus/investigadores/190893/detalle?lang=en",
-    "bio": "Fabio Cavaliere is a neuroscientist at the Achucarro Basque Center for Neuroscience. His research investigates brain pathologies and neurodegeneration, including Parkinson’s disease, cerebral ischemia, and astrocyte biology. He also works with human biomodels and brain organoids to study disease mechanisms and therapeutic possibilities.",
+    "bio": "Fabio Cavaliere is a neuroscientist at the Achucarro Basque Center for Neuroscience. He studies neurodegeneration and uses human biomodels and brain organoids to investigate disease mechanisms and therapeutic possibilities.",
     "group": "Achucarro Basque Center for Neuroscience"
   },
   {
@@ -30,8 +30,7 @@ const speakers = [
     "talk": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
     "date": "7 December 2026 · 15:30–16:30 CET · Online",
     "confirmed": true,
-    "bio": "Paolo Casale is a Senior Research Group Leader at Human Technopole in Milan and a Principal Investigator at Helmholtz Munich. His research develops AI methods that integrate human genetics and multimodal biological data to study disease mechanisms across biological scales.\n\nHe has led his research group at Helmholtz Munich since founding it in 2022 and joined Human Technopole in September 2026. Previously, he led an interdisciplinary team at insitro in the San Francisco Bay Area and conducted postdoctoral research in AI for biology at Microsoft Research in Boston. He holds a PhD in human genetics and statistical modelling from the University of Cambridge and EMBL-EBI, following training in physics at the University of Naples Federico II.",
-    "abstract": "Understanding how genetic variation leads to human disease requires phenotypes that capture biology at multiple scales, from tissue morphology to an individual’s overall health. In this talk, I will discuss how artificial intelligence can help derive such quantitative phenotypes from complex biomedical data and connect them to disease genetics.\n\nI will first show how representations learned from medical images can be combined with genetic association studies to identify and interpret genetic effects on tissue and organ morphology. Using examples from histology and retinal imaging, I will illustrate how these approaches can reveal disease-relevant genetic loci and provide interpretable views of their phenotypic consequences in tissues and organs [1, 2].\n\nI will then extend this perspective to individual health, presenting RisQ, a multimodal framework that learns shared structure in disease risk across hundreds of diseases and prediction horizons from biobank-scale data. These representations support disease prediction while providing quantitative phenotypes for genetic discovery [3].\n\nTogether, these examples illustrate how AI can expand the phenotypic space available to human genetics, moving beyond prediction towards an interpretable understanding of human disease biology.\n\n[1] Chaudhary S, et al. HistoGWAS: an AI-enabled framework for automated genetic analysis of tissue phenotypes in histology cohorts. Genome Biology. 2026.\n[2] Shilova L, et al. REECAP: Contrastive learning of retinal aging reveals genetic loci linking morphology to eye disease. medRxiv. 2025.\n[3] Hager P, et al. Learning the shared structure of human health across diseases, modalities, and time. medRxiv. 2026.",
+    "bio": "Paolo Casale is a Senior Research Group Leader at Human Technopole and a Principal Investigator at Helmholtz Munich. He develops AI methods combining human genetics and multimodal biological data to study disease mechanisms.",
     "source": "https://docs.google.com/document/d/1xugZ5_px0iw0MkkSrXiAqIkZS16xJ169IcPTXoir0FU/edit"
   },
   {
@@ -43,7 +42,7 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/peter-mertens-refined.jpg",
     "profile": "https://www.ovgu.de/Mertens.html",
-    "bio": "Peter Mertens directs the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg. His research combines clinical medicine and machine learning to detect nerve damage and assess nerve health. His team develops sensor-based decision support systems to predict frailty and support early diagnosis.",
+    "bio": "Peter Mertens directs the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg. His team combines machine learning and sensor-based decision support to assess nerve health and predict frailty.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
@@ -55,7 +54,7 @@ const speakers = [
     "talk": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
     "date": "7 December 2026 · 17:30–17:50",
     "confirmed": true,
-    "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice.",
+    "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research focuses on translating cell and gene therapies, including CAR T-cell therapeutics, into clinical practice.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
@@ -67,7 +66,7 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/luca-simeoni-refined.jpg",
     "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
-    "bio": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He investigates the molecular mechanisms that govern immune-cell signalling and activation, particularly in T cells. His work also explores therapeutic immune-cell engineering and strategies for modulating immune responses.",
+    "bio": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He studies T-cell signalling, immune-cell activation and therapeutic strategies for modulating immune responses.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
@@ -79,7 +78,7 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/christoph-hoeschen-refined.jpg",
     "profile": "https://www.lms.ovgu.de/lms/en/Group+Members/Head+of+the+group/Prof_+Dr_+rer_+nat_+Christoph+Hoeschen-p-40.html",
-    "bio": "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research spans medical imaging, radiation protection, diagnostic technologies, and intelligent healthcare systems. A central focus of his work is improving diagnostic information and clinical processes while supporting safer, more effective patient care.",
+    "bio": "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research covers medical imaging, radiation protection and intelligent healthcare systems to improve diagnostic information and patient care.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
@@ -91,7 +90,7 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/danny-schott-refined.jpg",
     "profile": "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
-    "bio": "Dr.-Ing. Danny Schott is a postdoctoral researcher in the Virtual and Augmented Reality Group at Otto von Guericke University Magdeburg. His research brings together interaction design, extended reality and artificial intelligence to develop immersive learning and training environments for medical education.",
+    "bio": "Danny Schott is a postdoctoral researcher in OVGU’s Virtual and Augmented Reality Group. His work combines interaction design, extended reality and AI to develop immersive learning environments for medical education.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
@@ -103,7 +102,7 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/lars-dornheim-refined.jpg",
     "profile": "https://www.dornheim.tech/en/about.html",
-    "bio": "Lars Dornheim is a computer scientist, entrepreneur, and founder of Dornheim Medical Images. His work combines medical image analysis, artificial intelligence, mathematical modelling, and interactive 3D visualization. He focuses on translating scientific methods into intuitive software tools for medicine, research, and clinical decision support.",
+    "bio": "Lars Dornheim is a computer scientist and founder of Dornheim Medical Images. His work combines medical image analysis, AI and interactive 3D visualization to develop software for research and clinical decision support.",
     "group": "Dornheim Medical Images GmbH"
   },
   {
@@ -115,7 +114,7 @@ const speakers = [
     "talk": "Talk title TBA",
     "date": "8 December 2026 · 15:30–16:30",
     "confirmed": true,
-    "bio": "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on conversational AI solutions for therapy and patient care. She brings a product development perspective to the application of AI in healthcare.",
+    "bio": "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on developing conversational AI solutions for therapy and patient care.",
     "group": "HASOMED"
   },
   {
@@ -433,7 +432,6 @@ function Speakers() {
                       {speaker.affiliations && <p className="speaker-affiliations">{speaker.affiliations}</p>}
                       <p className="speaker-bio">{speaker.bio || "Biography TBA"}</p>
                       <div className="talk-title">{speaker.talk || "Talk title TBA"}</div>
-                      {speaker.abstract && <details className="talk-abstract"><summary>Read abstract</summary><p>{speaker.abstract}</p></details>}
                       {speaker.profile && <a className="speaker-profile" href={speaker.profile} target="_blank" rel="noreferrer">Official profile <ExternalLink size={13} /></a>}
                     </div>
                   </FadeIn>
