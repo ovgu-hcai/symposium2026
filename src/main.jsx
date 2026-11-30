@@ -23,13 +23,16 @@ const speakers = [
   {
     "id": 10,
     "name": "Francesco Paolo Casale",
-    "group": "Helmholtz Munich",
-    "role": "Role TBA · Helmholtz Munich",
+    "group": "Human Technopole / Helmholtz Munich / Technical University of Munich",
+    "role": "Senior Research Group Leader · Human Technopole; Principal Investigator · Helmholtz Munich",
+    "affiliations": "Human Technopole, Milan, Italy · Helmholtz Munich, Munich, Germany · Faculty of Informatics, Technical University of Munich, Garching, Germany",
     "image": null,
-    "talk": "Talk title TBA",
+    "talk": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
     "date": "7 December 2026 · 15:30–16:30 CET · Online",
     "confirmed": true,
-    "bio": "Biography TBA"
+    "bio": "Paolo Casale is a Senior Research Group Leader at Human Technopole in Milan and a Principal Investigator at Helmholtz Munich. His research develops AI methods that integrate human genetics and multimodal biological data to study disease mechanisms across biological scales.\n\nHe has led his research group at Helmholtz Munich since founding it in 2022 and joined Human Technopole in September 2026. Previously, he led an interdisciplinary team at insitro in the San Francisco Bay Area and conducted postdoctoral research in AI for biology at Microsoft Research in Boston. He holds a PhD in human genetics and statistical modelling from the University of Cambridge and EMBL-EBI, following training in physics at the University of Naples Federico II.",
+    "abstract": "Understanding how genetic variation leads to human disease requires phenotypes that capture biology at multiple scales, from tissue morphology to an individual’s overall health. In this talk, I will discuss how artificial intelligence can help derive such quantitative phenotypes from complex biomedical data and connect them to disease genetics.\n\nI will first show how representations learned from medical images can be combined with genetic association studies to identify and interpret genetic effects on tissue and organ morphology. Using examples from histology and retinal imaging, I will illustrate how these approaches can reveal disease-relevant genetic loci and provide interpretable views of their phenotypic consequences in tissues and organs [1, 2].\n\nI will then extend this perspective to individual health, presenting RisQ, a multimodal framework that learns shared structure in disease risk across hundreds of diseases and prediction horizons from biobank-scale data. These representations support disease prediction while providing quantitative phenotypes for genetic discovery [3].\n\nTogether, these examples illustrate how AI can expand the phenotypic space available to human genetics, moving beyond prediction towards an interpretable understanding of human disease biology.\n\n[1] Chaudhary S, et al. HistoGWAS: an AI-enabled framework for automated genetic analysis of tissue phenotypes in histology cohorts. Genome Biology. 2026.\n[2] Shilova L, et al. REECAP: Contrastive learning of retinal aging reveals genetic loci linking morphology to eye disease. medRxiv. 2025.\n[3] Hager P, et al. Learning the shared structure of human health across diseases, modalities, and time. medRxiv. 2026.",
+    "source": "https://docs.google.com/document/d/1xugZ5_px0iw0MkkSrXiAqIkZS16xJ169IcPTXoir0FU/edit"
   },
   {
     "id": 5,
@@ -136,7 +139,7 @@ const schedule = [
       { time: "13:00 – 14:00", type: "session", title: "Welcome", speaker: "Prof. Dr.-Ing. Ernesto W. De Luca" },
       { time: "14:00 – 15:00", type: "talk", title: "Human Biomodels as an alternative to animal models in neuroscience.", speaker: "Dr. Fabio Cavaliere" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
-      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Francesco Paolo Casale · Helmholtz Munich · Online" },
+      { time: "15:30 – 16:30", type: "talk", title: "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales", speaker: "Francesco Paolo Casale · Human Technopole / Helmholtz Munich / Technical University of Munich · Online (CET)" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
       { time: "17:30 – 17:50", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }

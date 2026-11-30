@@ -240,16 +240,20 @@
       "id": "francesco-paolo-casale",
       "name": "Francesco Paolo Casale",
       "status": "confirmed",
-      "affiliation": "Helmholtz Munich",
-      "role": "TBA",
-      "bioNotes": "TBA",
+      "verificationStatus": "organizer-supplied",
+      "affiliation": "Human Technopole, Milan, Italy · Helmholtz Munich, Munich, Germany · Faculty of Informatics, Technical University of Munich, Garching, Germany",
+      "role": "Senior Research Group Leader · Human Technopole; Principal Investigator · Helmholtz Munich",
+      "bioNotes": "Paolo Casale is a Senior Research Group Leader at Human Technopole in Milan and a Principal Investigator at Helmholtz Munich. His research develops AI methods that integrate human genetics and multimodal biological data to study disease mechanisms across biological scales.\n\nHe has led his research group at Helmholtz Munich since founding it in 2022 and joined Human Technopole in September 2026. Previously, he led an interdisciplinary team at insitro in the San Francisco Bay Area and conducted postdoctoral research in AI for biology at Microsoft Research in Boston. He holds a PhD in human genetics and statistical modelling from the University of Cambridge and EMBL-EBI, following training in physics at the University of Naples Federico II.",
       "portraitUrl": null,
-      "talkTitle": "TBA",
+      "profileUrl": null,
+      "talkTitle": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
+      "abstract": "Understanding how genetic variation leads to human disease requires phenotypes that capture biology at multiple scales, from tissue morphology to an individual’s overall health. In this talk, I will discuss how artificial intelligence can help derive such quantitative phenotypes from complex biomedical data and connect them to disease genetics.\n\nI will first show how representations learned from medical images can be combined with genetic association studies to identify and interpret genetic effects on tissue and organ morphology. Using examples from histology and retinal imaging, I will illustrate how these approaches can reveal disease-relevant genetic loci and provide interpretable views of their phenotypic consequences in tissues and organs [1, 2].\n\nI will then extend this perspective to individual health, presenting RisQ, a multimodal framework that learns shared structure in disease risk across hundreds of diseases and prediction horizons from biobank-scale data. These representations support disease prediction while providing quantitative phenotypes for genetic discovery [3].\n\nTogether, these examples illustrate how AI can expand the phenotypic space available to human genetics, moving beyond prediction towards an interpretable understanding of human disease biology.\n\n[1] Chaudhary S, et al. HistoGWAS: an AI-enabled framework for automated genetic analysis of tissue phenotypes in histology cohorts. Genome Biology. 2026.\n[2] Shilova L, et al. REECAP: Contrastive learning of retinal aging reveals genetic loci linking morphology to eye disease. medRxiv. 2025.\n[3] Hager P, et al. Learning the shared structure of human health across diseases, modalities, and time. medRxiv. 2026.",
       "proposedSchedule": {
         "date": "2026-12-07",
         "time": "15:30",
-        "note": "Online · 15:30–16:30 CET"
-      }
+        "note": "Online, 15:30–16:30 CET; 45-minute presentation and 15-minute discussion."
+      },
+      "sourceUrl": "https://docs.google.com/document/d/1xugZ5_px0iw0MkkSrXiAqIkZS16xJ169IcPTXoir0FU/edit"
     }
   ]
 }
