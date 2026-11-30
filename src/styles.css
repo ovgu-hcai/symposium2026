@@ -185,9 +185,4 @@ footer{padding:70px 0 25px;position:relative;z-index:2}.footer-top{display:flex;
 .talk-abstract{margin-top:20px;color:#9ca8ba;font-size:13px;line-height:1.8}
 .talk-abstract summary{cursor:pointer;color:#9ce8e3}
 .talk-abstract p,.speaker-bio{white-space:pre-line}
-.pending-talks{padding:24px;border-radius:20px;margin-bottom:28px}
-.pending-talks h3{color:#9ce8e3;margin:0 0 12px}
-.pending-talks p,.pending-talks li{line-height:1.7;color:#9ca8ba}
-.pending-talks ol{padding-left:24px}
-.pending-talks li+li{margin-top:16px}
 @media(max-width:700px){.speaker-organisation{padding:14px;border-radius:18px}.speaker-organisation-title{font-size:14px}}

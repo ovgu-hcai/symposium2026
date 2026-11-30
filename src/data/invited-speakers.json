@@ -172,9 +172,9 @@
       "profileUrl": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
       "portraitUrl": "/symposium2026/images/speakers/luca-simeoni-refined.jpg",
       "proposedSchedule": {
-        "date": null,
-        "time": null,
-        "note": "Speaks after Stephan Fricke; date, time and duration TBA."
+        "date": "2026-12-08",
+        "time": "10:00",
+        "note": "10:00–11:00; restored existing programme slot as requested."
       },
       "researchNote": null,
       "talkTitle": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation"
@@ -211,9 +211,9 @@
       "talkTitle": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
       "abstract": null,
       "proposedSchedule": {
-        "date": null,
-        "time": null,
-        "note": "Speaks first, followed by Luca Simeoni; date, time and duration TBA."
+        "date": "2026-12-07",
+        "time": "17:30",
+        "note": "17:30–17:50; restored existing programme slot as requested."
       },
       "sourceUrl": null
     },

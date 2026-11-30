@@ -50,7 +50,7 @@ const speakers = [
     "profile": "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
     "role": "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
     "talk": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
-    "date": "Date and time TBA",
+    "date": "7 December 2026 · 17:30–17:50",
     "confirmed": true,
     "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
@@ -60,7 +60,7 @@ const speakers = [
     "name": "Prof. Dr. Luca Simeoni",
     "role": "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
     "talk": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation",
-    "date": "Date and time TBA",
+    "date": "8 December 2026 · 10:00–11:00",
     "confirmed": true,
     "image": "./images/speakers/luca-simeoni-refined.jpg",
     "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
@@ -138,7 +138,7 @@ const schedule = [
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Francesco Paolo Casale · Helmholtz Munich · Online" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
-      { time: "17:30 – 17:50", type: "session", title: "Programme TBA" },
+      { time: "17:30 – 17:50", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
@@ -147,7 +147,7 @@ const schedule = [
     items: [
       { time: "08:00 – 09:00", type: "break", title: "Welcome Coffee" },
       { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
-      { time: "10:00 – 11:00", type: "session", title: "Programme TBA" },
+      { time: "10:00 – 11:00", type: "talk", title: "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. Luca Simeoni" },
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "13:00 – 14:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Gabriele Arcidiacono" },
@@ -452,14 +452,6 @@ function Schedule() {
           <div><span className="kicker">2026 programme</span><h2>Two days.<br /><em>One shared future.</em></h2></div>
           <p>The two-day programme brings together expert talks, shared discussion, and time to connect. Individual talk titles will be announced soon.</p>
         </FadeIn>
-        <aside className="pending-talks glass">
-          <h3>Consecutive talks · Date and time TBA</h3>
-          <p>Prof. Dr. med. habil. Stephan Fricke will speak first, followed by Prof. Dr. Luca Simeoni. Session timing TBA.</p>
-          <ol>
-            <li><strong>Prof. Dr. med. habil. Stephan Fricke</strong><p>Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty</p></li>
-            <li><strong>Prof. Dr. Luca Simeoni</strong><p>Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation</p></li>
-          </ol>
-        </aside>
         <div className="schedule-days">
           {schedule.map((day, dayIndex) => <FadeIn className="schedule-day glass" key={day.day} delay={dayIndex * .1}>
             <div className="schedule-day-head"><div><small>{day.day} · {day.weekday}</small><h3>{day.date}</h3></div><CalendarDays /></div>
