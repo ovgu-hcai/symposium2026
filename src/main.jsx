@@ -63,7 +63,7 @@ const speakers = [
     "name": "Prof. Dr. Luca Simeoni",
     "role": "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
     "talk": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation",
-    "date": "After Stephan Fricke · Time TBA",
+    "date": null,
     "confirmed": true,
     "image": "./images/speakers/luca-simeoni-refined.jpg",
     "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
@@ -142,7 +142,7 @@ const schedule = [
       { time: "15:30 – 16:30", type: "talk", title: "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales", speaker: "Francesco Paolo Casale · Human Technopole / Helmholtz Munich / Technical University of Munich · Online (CET)" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
       { time: "17:30 – 17:50", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
-      { time: "TBA", type: "talk", title: "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. Luca Simeoni" },
+      { time: null, type: "talk", title: "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. Luca Simeoni" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
@@ -429,7 +429,7 @@ function Speakers() {
                     <div className="speaker-info">
                       <span className="speaker-number">{String(speakers.indexOf(speaker) + 1).padStart(2, "0")}</span>
                       <h3>{speaker.name}</h3><p>{speaker.role}</p>
-                      <div className="speaker-date"><CalendarDays size={13} />{speaker.date || "Date and time TBA"}</div>
+                      {speaker.date !== null && <div className="speaker-date"><CalendarDays size={13} />{speaker.date || "Date and time TBA"}</div>}
                       {speaker.affiliations && <p className="speaker-affiliations">{speaker.affiliations}</p>}
                       <p className="speaker-bio">{speaker.bio || "Biography TBA"}</p>
                       <div className="talk-title">{speaker.talk || "Talk title TBA"}</div>
@@ -460,7 +460,7 @@ function Schedule() {
             <div className="schedule-day-head"><div><small>{day.day} · {day.weekday}</small><h3>{day.date}</h3></div><CalendarDays /></div>
             <div className="schedule-list">
               {day.items.map((item, index) => <div className={`schedule-item ${item.type}`} key={`${day.day}-${index}`}>
-                <time>{item.time}</time>
+                {item.time ? <time>{item.time}</time> : <span aria-hidden="true" />}
                 <div><h4>{item.title}</h4>{item.speaker && <p>{item.speaker}</p>}</div>
               </div>)}
             </div>
