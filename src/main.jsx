@@ -9,92 +9,123 @@ import "./styles.css";
 
 const speakers = [
   {
-    id: 1,
-    name: "Celina Messner",
-    image: "./images/speakers/celina-messner.png",
-    profile: "https://de.linkedin.com/in/celinamessner",
-    role: "Head of Product, Conversational AI · HealthyCloud GmbH (HASOMED Group)",
-    talk: "Talk title TBA",
-    date: "Date and time TBA",
-    confirmed: true,
-    bio: "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on conversational AI solutions for therapy and patient care. She brings a product development perspective to the application of AI in healthcare."
+    "id": 4,
+    "name": "Dr. Fabio Cavaliere",
+    "role": "Senior Researcher · Achucarro Basque Center for Neuroscience",
+    "talk": "Human Biomodels as an alternative to animal models in neuroscience.",
+    "date": "7 December 2026 · 14:00–15:00",
+    "confirmed": true,
+    "image": "./images/speakers/fabio-cavaliere-refined.jpg",
+    "profile": "https://research.science.eus/investigadores/190893/detalle?lang=en",
+    "bio": "Fabio Cavaliere is a neuroscientist at the Achucarro Basque Center for Neuroscience. His research investigates brain pathologies and neurodegeneration, including Parkinson’s disease, cerebral ischemia, and astrocyte biology. He also works with human biomodels and brain organoids to study disease mechanisms and therapeutic possibilities.",
+    "group": "Achucarro Basque Center for Neuroscience"
   },
   {
-    id: 2,
-    name: "Dr. Danny Schott",
-    role: "Postdoctoral Researcher, Virtual and Augmented Reality Group · OVGU",
-    talk: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators",
-    date: "8 December 2026 · 11:00–12:00",
-    confirmed: true,
-    image: "./images/speakers/danny-schott-refined.jpg",
-    profile: "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
-    bio: "Dr.-Ing. Danny Schott is a postdoctoral researcher in the Virtual and Augmented Reality Group at Otto von Guericke University Magdeburg. His research brings together interaction design, extended reality and artificial intelligence to develop immersive learning and training environments for medical education."
+    "id": 10,
+    "name": "Francesco Paolo Casale",
+    "group": "Helmholtz Munich",
+    "role": "Role TBA · Helmholtz Munich",
+    "image": null,
+    "talk": "Talk title TBA",
+    "date": "7 December 2026 · 15:30–16:30 CET · Online",
+    "confirmed": true,
+    "bio": "Biography TBA"
   },
   {
-    id: 3,
-    name: "Prof. Dr. rer. nat. Christoph Hoeschen",
-    role: "Head of the Chair of Medical Systems Technology · OVGU",
-    talk: "Talk title TBA",
-    date: "8 December 2026 · 09:00–10:00",
-    confirmed: true,
-    image: "./images/speakers/christoph-hoeschen-refined.jpg",
-    profile: "https://www.lms.ovgu.de/lms/en/Group+Members/Head+of+the+group/Prof_+Dr_+rer_+nat_+Christoph+Hoeschen-p-40.html",
-    bio: "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research spans medical imaging, radiation protection, diagnostic technologies, and intelligent healthcare systems. A central focus of his work is improving diagnostic information and clinical processes while supporting safer, more effective patient care."
+    "id": 5,
+    "name": "Prof. Dr. med. Peter Mertens",
+    "role": "Director, University Clinic for Kidney and Hypertension Diseases · University Hospital Magdeburg",
+    "talk": "Machine learning to understand nerve health status",
+    "date": "7 December 2026 · 16:30–17:30",
+    "confirmed": true,
+    "image": "./images/speakers/peter-mertens-refined.jpg",
+    "profile": "https://www.ovgu.de/Mertens.html",
+    "bio": "Peter Mertens directs the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg. His research combines clinical medicine and machine learning to detect nerve damage and assess nerve health. His team develops sensor-based decision support systems to predict frailty and support early diagnosis.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
-    id: 4,
-    name: "Dr. Fabio Cavaliere",
-    role: "Senior Researcher · Achucarro Basque Center for Neuroscience",
-    talk: "Talk title TBA",
-    date: "7 December 2026 · 14:00–15:00",
-    confirmed: true,
-    image: "./images/speakers/fabio-cavaliere-refined.jpg",
-    profile: "https://research.science.eus/investigadores/190893/detalle?lang=en",
-    bio: "Fabio Cavaliere is a neuroscientist at the Achucarro Basque Center for Neuroscience. His research investigates brain pathologies and neurodegeneration, including Parkinson’s disease, cerebral ischemia, and astrocyte biology. He also works with human biomodels and brain organoids to study disease mechanisms and therapeutic possibilities."
+    "id": 8,
+    "name": "Prof. Dr. med. habil. Stephan Fricke",
+    "image": "./images/speakers/stephan-fricke.png",
+    "profile": "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
+    "role": "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
+    "talk": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
+    "date": "Date and time TBA",
+    "confirmed": true,
+    "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
-    id: 5,
-    name: "Prof. Dr. med. Peter Mertens",
-    role: "Director, University Clinic for Kidney and Hypertension Diseases · University Hospital Magdeburg",
-    talk: "Machine learning to understand nerve health status",
-    date: "7 December 2026 · 16:30–17:30",
-    confirmed: true,
-    image: "./images/speakers/peter-mertens-refined.jpg",
-    profile: "https://www.ovgu.de/Mertens.html",
-    bio: "Peter Mertens directs the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg. His research combines clinical medicine and machine learning to detect nerve damage and assess nerve health. His team develops sensor-based decision support systems to predict frailty and support early diagnosis."
+    "id": 7,
+    "name": "Prof. Dr. Luca Simeoni",
+    "role": "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
+    "talk": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation",
+    "date": "Date and time TBA",
+    "confirmed": true,
+    "image": "./images/speakers/luca-simeoni-refined.jpg",
+    "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
+    "bio": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He investigates the molecular mechanisms that govern immune-cell signalling and activation, particularly in T cells. His work also explores therapeutic immune-cell engineering and strategies for modulating immune responses.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
-    id: 6,
-    name: "Dipl.-Inf. Lars Dornheim",
-    role: "Founder · Dornheim Medical Images GmbH",
-    talk: "Talk title TBA",
-    date: "8 December 2026 · 14:00–15:00",
-    confirmed: true,
-    image: "./images/speakers/lars-dornheim-refined.jpg",
-    profile: "https://www.dornheim.tech/en/about.html",
-    bio: "Lars Dornheim is a computer scientist, entrepreneur, and founder of Dornheim Medical Images. His work combines medical image analysis, artificial intelligence, mathematical modelling, and interactive 3D visualization. He focuses on translating scientific methods into intuitive software tools for medicine, research, and clinical decision support."
+    "id": 3,
+    "name": "Prof. Dr. rer. nat. Christoph Hoeschen",
+    "role": "Head of the Chair of Medical Systems Technology · OVGU",
+    "talk": "Talk title TBA",
+    "date": "8 December 2026 · 09:00–10:00",
+    "confirmed": true,
+    "image": "./images/speakers/christoph-hoeschen-refined.jpg",
+    "profile": "https://www.lms.ovgu.de/lms/en/Group+Members/Head+of+the+group/Prof_+Dr_+rer_+nat_+Christoph+Hoeschen-p-40.html",
+    "bio": "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research spans medical imaging, radiation protection, diagnostic technologies, and intelligent healthcare systems. A central focus of his work is improving diagnostic information and clinical processes while supporting safer, more effective patient care.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
-    id: 7,
-    name: "Prof. Dr. Luca Simeoni",
-    role: "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
-    talk: "Talk title TBA",
-    date: "8 December 2026 · 10:00–11:00",
-    confirmed: true,
-    image: "./images/speakers/luca-simeoni-refined.jpg",
-    profile: "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
-    bio: "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He investigates the molecular mechanisms that govern immune-cell signalling and activation, particularly in T cells. His work also explores therapeutic immune-cell engineering and strategies for modulating immune responses."
+    "id": 2,
+    "name": "Dr. Danny Schott",
+    "role": "Postdoctoral Researcher, Virtual and Augmented Reality Group · OVGU",
+    "talk": "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators",
+    "date": "8 December 2026 · 11:00–12:00",
+    "confirmed": true,
+    "image": "./images/speakers/danny-schott-refined.jpg",
+    "profile": "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
+    "bio": "Dr.-Ing. Danny Schott is a postdoctoral researcher in the Virtual and Augmented Reality Group at Otto von Guericke University Magdeburg. His research brings together interaction design, extended reality and artificial intelligence to develop immersive learning and training environments for medical education.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
-    id: 8,
-    name: "Prof. Dr. med. habil. Stephan Fricke",
-    image: "./images/speakers/stephan-fricke.png",
-    profile: "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
-    role: "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
-    talk: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
-    date: "7 December 2026 · 17:30–17:50",
-    confirmed: true,
-    bio: "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice."
+    "id": 6,
+    "name": "Dipl.-Inf. Lars Dornheim",
+    "role": "Founder · Dornheim Medical Images GmbH",
+    "talk": "Talk title TBA",
+    "date": "8 December 2026 · 14:00–15:00",
+    "confirmed": true,
+    "image": "./images/speakers/lars-dornheim-refined.jpg",
+    "profile": "https://www.dornheim.tech/en/about.html",
+    "bio": "Lars Dornheim is a computer scientist, entrepreneur, and founder of Dornheim Medical Images. His work combines medical image analysis, artificial intelligence, mathematical modelling, and interactive 3D visualization. He focuses on translating scientific methods into intuitive software tools for medicine, research, and clinical decision support.",
+    "group": "Dornheim Medical Images GmbH"
+  },
+  {
+    "id": 1,
+    "name": "Celina Messner",
+    "image": "./images/speakers/celina-messner.png",
+    "profile": "https://de.linkedin.com/in/celinamessner",
+    "role": "Head of Product, Conversational AI · HealthyCloud GmbH (HASOMED Group)",
+    "talk": "Talk title TBA",
+    "date": "8 December 2026 · 15:30–16:30",
+    "confirmed": true,
+    "bio": "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on conversational AI solutions for therapy and patient care. She brings a product development perspective to the application of AI in healthcare.",
+    "group": "HASOMED"
+  },
+  {
+    "id": 9,
+    "name": "Bea Schäfer",
+    "group": "HASOMED",
+    "image": null,
+    "profile": null,
+    "role": "Role TBA · HASOMED",
+    "talk": "Talk title TBA",
+    "date": "8 December 2026 · 15:30–16:30",
+    "confirmed": true,
+    "bio": "Biography TBA"
   }
 ];
 
@@ -103,11 +134,11 @@ const schedule = [
     day: "Day 01", date: "7 December 2026", weekday: "Monday",
     items: [
       { time: "13:00 – 14:00", type: "session", title: "Welcome", speaker: "Prof. Dr.-Ing. Ernesto W. De Luca" },
-      { time: "14:00 – 15:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Fabio Cavaliere" },
+      { time: "14:00 – 15:00", type: "talk", title: "Human Biomodels as an alternative to animal models in neuroscience.", speaker: "Dr. Fabio Cavaliere" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Francesco Paolo Casale · Helmholtz Munich · Online" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
-      { time: "17:30 – 17:50", type: "talk", title: "Human-Centred AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
+      { time: "17:30 – 17:50", type: "session", title: "Programme TBA" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
@@ -116,13 +147,13 @@ const schedule = [
     items: [
       { time: "08:00 – 09:00", type: "break", title: "Welcome Coffee" },
       { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
-      { time: "10:00 – 11:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. Luca Simeoni" },
+      { time: "10:00 – 11:00", type: "session", title: "Programme TBA" },
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "13:00 – 14:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Gabriele Arcidiacono" },
       { time: "14:00 – 15:00", type: "talk", title: "Talk title TBA", speaker: "Dipl.-Inf. Lars Dornheim" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
-      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Ingo Heyroth" },
+      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Celina Messner + Bea Schäfer · HASOMED" },
       { time: "16:30 – 17:30", type: "special", title: "Discussion and Incubator Introduction", speaker: "Innovation Xperience Incubator" }
     ]
   }
@@ -382,18 +413,30 @@ function Speakers() {
           <div><span className="kicker">2026 speakers</span><h2>Meet the voices<br /><em>shaping the conversation.</em></h2></div>
           <p>Meet the confirmed speakers joining HCAI Symposium 2026. Additional voices and talk details will be announced soon.</p>
         </FadeIn>
-        <div className="speaker-grid">
-          {speakers.map((speaker, i) => (
-            <FadeIn key={speaker.id} className={`speaker-card glass ${speaker.confirmed ? "confirmed-card" : "tba-card"} ${speaker.image ? "has-photo" : "no-photo"}`} delay={(i % 2) * .06}>
-              <div className={`speaker-avatar ${speaker.image ? "speaker-photo" : "tba-avatar"}`}>{speaker.image ? <img src={speaker.image} alt={speaker.name} loading="lazy" /> : <UserRound size={48} />}<div className="avatar-shine" /></div>
-              <div className="speaker-info">
-                <span className="speaker-number">0{i + 1}</span><h3>{speaker.name}</h3><p>{speaker.role}</p>
-                {speaker.date && <div className="speaker-date"><CalendarDays size={13} />{speaker.date}</div>}
-                {speaker.bio && <p className="speaker-bio">{speaker.bio}</p>}
-                <div className="talk-title">{speaker.talk}</div>
-                {speaker.profile && <a className="speaker-profile" href={speaker.profile} target="_blank" rel="noreferrer">Official profile <ExternalLink size={13} /></a>}
+        <div className="speaker-groups">
+          {[...new Set(speakers.map(speaker => speaker.group))].map(group => (
+            <section className="speaker-organisation" key={group} aria-label={group}>
+              <h3 className="speaker-organisation-title">{group}</h3>
+              <div className="speaker-grid">
+                {speakers.filter(speaker => speaker.group === group).map((speaker, i) => (
+                  <FadeIn key={speaker.id} className={`speaker-card glass confirmed-card ${speaker.image ? "has-photo" : "no-photo"}`} delay={(i % 2) * .06}>
+                    <div className={`speaker-avatar ${speaker.image ? "speaker-photo" : "speaker-photo-blank"}`} aria-hidden={!speaker.image || undefined}>
+                      {speaker.image && <img src={speaker.image} alt={speaker.name} loading="lazy" />}
+                    </div>
+                    <div className="speaker-info">
+                      <span className="speaker-number">{String(speakers.indexOf(speaker) + 1).padStart(2, "0")}</span>
+                      <h3>{speaker.name}</h3><p>{speaker.role}</p>
+                      <div className="speaker-date"><CalendarDays size={13} />{speaker.date || "Date and time TBA"}</div>
+                      {speaker.affiliations && <p className="speaker-affiliations">{speaker.affiliations}</p>}
+                      <p className="speaker-bio">{speaker.bio || "Biography TBA"}</p>
+                      <div className="talk-title">{speaker.talk || "Talk title TBA"}</div>
+                      {speaker.abstract && <details className="talk-abstract"><summary>Read abstract</summary><p>{speaker.abstract}</p></details>}
+                      {speaker.profile && <a className="speaker-profile" href={speaker.profile} target="_blank" rel="noreferrer">Official profile <ExternalLink size={13} /></a>}
+                    </div>
+                  </FadeIn>
+                ))}
               </div>
-            </FadeIn>
+            </section>
           ))}
         </div>
       </div>
@@ -409,6 +452,14 @@ function Schedule() {
           <div><span className="kicker">2026 programme</span><h2>Two days.<br /><em>One shared future.</em></h2></div>
           <p>The two-day programme brings together expert talks, shared discussion, and time to connect. Individual talk titles will be announced soon.</p>
         </FadeIn>
+        <aside className="pending-talks glass">
+          <h3>Consecutive talks · Date and time TBA</h3>
+          <p>Prof. Dr. med. habil. Stephan Fricke will speak first, followed by Prof. Dr. Luca Simeoni. Session timing TBA.</p>
+          <ol>
+            <li><strong>Prof. Dr. med. habil. Stephan Fricke</strong><p>Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty</p></li>
+            <li><strong>Prof. Dr. Luca Simeoni</strong><p>Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation</p></li>
+          </ol>
+        </aside>
         <div className="schedule-days">
           {schedule.map((day, dayIndex) => <FadeIn className="schedule-day glass" key={day.day} delay={dayIndex * .1}>
             <div className="schedule-day-head"><div><small>{day.day} · {day.weekday}</small><h3>{day.date}</h3></div><CalendarDays /></div>

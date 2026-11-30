@@ -1,11 +1,11 @@
 {
   "publicationPolicy": "Only speakers with status confirmed may be shown on the public website.",
-  "lastReviewed": "2026-11-17",
+  "lastReviewed": "2026-11-30",
   "speakers": [
     {
       "id": "ingo-heyroth",
       "name": "Ingo Heyroth",
-      "status": "invited",
+      "status": "replaced",
       "verificationStatus": "partial",
       "location": "Magdeburg, Germany",
       "affiliation": "HASOMED GmbH",
@@ -15,7 +15,7 @@
       "researchSourceUrl": "https://hasomed.de/fr/rehacom_-_computergestuetzte_neuropsychologische_therapie_18-19-01-2019-2/",
       "portraitUrl": null,
       "proposedSchedule": null,
-      "researchNote": "The supplied management page no longer lists him; current role and portrait need confirmation before publication."
+      "researchNote": "Organizer message of 27 November 2026 names Celina Messner and Bea Schäfer as the HASOMED speakers instead."
     },
     {
       "id": "celina-messner",
@@ -28,8 +28,12 @@
       "bioNotes": "Leads conversational AI product development for therapy and patient care at HASOMED.",
       "profileUrl": null,
       "portraitUrl": null,
-      "proposedSchedule": null,
-      "researchNote": "The submitted proposal discusses synthetic therapy and a possible joint talk. The final title, schedule, and co-speaker details are pending."
+      "proposedSchedule": {
+        "date": "2026-12-08",
+        "time": "15:30",
+        "note": "Joint HASOMED talk with Bea Schäfer; title TBA."
+      },
+      "researchNote": "Organizer confirmed Celina Messner and Bea Schäfer as the HASOMED speakers."
     },
     {
       "id": "danny-schott",
@@ -168,11 +172,12 @@
       "profileUrl": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
       "portraitUrl": "/symposium2026/images/speakers/luca-simeoni-refined.jpg",
       "proposedSchedule": {
-        "date": "2026-12-08",
+        "date": null,
         "time": null,
-        "note": "Confirmed speaker; time TBA."
+        "note": "Speaks after Stephan Fricke; date, time and duration TBA."
       },
-      "researchNote": null
+      "researchNote": null,
+      "talkTitle": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation"
     },
     {
       "id": "fabio-cavaliere",
@@ -190,7 +195,61 @@
         "time": null,
         "note": "Confirmed speaker; time TBA."
       },
-      "researchNote": "Organizer confirmed that this is the neuroscientist Fabio Cavaliere, formerly connected with Magdeburg research institutions."
+      "researchNote": "Organizer confirmed that this is the neuroscientist Fabio Cavaliere, formerly connected with Magdeburg research institutions.",
+      "talkTitle": "Human Biomodels as an alternative to animal models in neuroscience."
+    },
+    {
+      "id": "stephan-fricke",
+      "name": "Prof. Dr. med. habil. Stephan Fricke",
+      "status": "confirmed",
+      "verificationStatus": "organizer-supplied",
+      "affiliation": "Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
+      "role": "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
+      "bioNotes": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research combines clinical immunology, haematology and oncology with cell and gene therapy development. His work focuses on translating advanced therapies, including CAR T-cell therapeutics, into clinical practice.",
+      "portraitUrl": "/symposium2026/images/speakers/stephan-fricke.png",
+      "profileUrl": "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
+      "talkTitle": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
+      "abstract": null,
+      "proposedSchedule": {
+        "date": null,
+        "time": null,
+        "note": "Speaks first, followed by Luca Simeoni; date, time and duration TBA."
+      },
+      "sourceUrl": null
+    },
+    {
+      "id": "bea-schaefer",
+      "name": "Bea Schäfer",
+      "status": "confirmed",
+      "verificationStatus": "organizer-supplied",
+      "affiliation": "HASOMED",
+      "role": "TBA",
+      "bioNotes": "Biography TBA",
+      "portraitUrl": null,
+      "profileUrl": null,
+      "talkTitle": "Talk title TBA",
+      "abstract": null,
+      "proposedSchedule": {
+        "date": "2026-12-08",
+        "time": "15:30",
+        "note": "Joint HASOMED talk with Celina Messner; title TBA."
+      },
+      "sourceUrl": null
+    },
+    {
+      "id": "francesco-paolo-casale",
+      "name": "Francesco Paolo Casale",
+      "status": "confirmed",
+      "affiliation": "Helmholtz Munich",
+      "role": "TBA",
+      "bioNotes": "TBA",
+      "portraitUrl": null,
+      "talkTitle": "TBA",
+      "proposedSchedule": {
+        "date": "2026-12-07",
+        "time": "15:30",
+        "note": "Online · 15:30–16:30 CET"
+      }
     }
   ]
 }
