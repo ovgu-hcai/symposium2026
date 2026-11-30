@@ -63,7 +63,7 @@ const speakers = [
     "name": "Prof. Dr. Luca Simeoni",
     "role": "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
     "talk": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation",
-    "date": "8 December 2026 · 10:00–11:00",
+    "date": "After Stephan Fricke · Time TBA",
     "confirmed": true,
     "image": "./images/speakers/luca-simeoni-refined.jpg",
     "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
@@ -142,6 +142,7 @@ const schedule = [
       { time: "15:30 – 16:30", type: "talk", title: "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales", speaker: "Francesco Paolo Casale · Human Technopole / Helmholtz Munich / Technical University of Munich · Online (CET)" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
       { time: "17:30 – 17:50", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
+      { time: "TBA", type: "talk", title: "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. Luca Simeoni" },
       { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
@@ -150,7 +151,6 @@ const schedule = [
     items: [
       { time: "08:00 – 09:00", type: "break", title: "Welcome Coffee" },
       { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
-      { time: "10:00 – 11:00", type: "talk", title: "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. Luca Simeoni" },
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "13:00 – 14:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Gabriele Arcidiacono" },

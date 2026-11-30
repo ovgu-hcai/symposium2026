@@ -169,12 +169,7 @@ footer{padding:70px 0 25px;position:relative;z-index:2}.footer-top{display:flex;
   transform: none;
 }
 
-/* Fill the existing portrait frames for the two supplied headshots. */
-.confirmed-card .speaker-photo img[src$="celina-messner.png"],
-.confirmed-card .speaker-photo img[src$="stephan-fricke.png"] {
-  object-fit: cover !important;
-  object-position: center bottom !important;
-}
+
 
 /* Transparent organisation outlines keep related speakers together. */
 .speaker-groups{display:grid;gap:32px}
@@ -186,3 +181,13 @@ footer{padding:70px 0 25px;position:relative;z-index:2}.footer-top{display:flex;
 .talk-abstract summary{cursor:pointer;color:#9ce8e3}
 .talk-abstract p,.speaker-bio{white-space:pre-line}
 @media(max-width:700px){.speaker-organisation{padding:14px;border-radius:18px}.speaker-organisation-title{font-size:14px}}
+
+/* One portrait frame and crop for every speaker, including narrow screens. */
+.speaker-organisation .confirmed-card{grid-template-columns:280px minmax(0,1fr);align-items:start;min-height:0}
+.speaker-organisation .confirmed-card .speaker-avatar{position:relative;display:block;width:100%;max-width:280px;height:auto;min-height:0;aspect-ratio:4/5;align-self:start;justify-self:center;flex:none;overflow:hidden;border-radius:18px}
+.speaker-organisation .confirmed-card .speaker-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:100%;aspect-ratio:auto;object-fit:cover!important;object-position:center 25%!important;transform:none!important;filter:none;transition:none}
+.speaker-organisation .confirmed-card .speaker-info{min-width:0;padding:16px 12px;justify-content:flex-start}
+.speaker-organisation .confirmed-card .speaker-info h3{display:block;overflow:visible}
+.speaker-organisation .confirmed-card .speaker-date{flex-wrap:wrap;line-height:1.6}
+@media(max-width:900px){.speaker-organisation .confirmed-card{grid-template-columns:220px minmax(0,1fr)}}
+@media(max-width:700px){.speaker-organisation .confirmed-card{display:flex;flex-direction:column;gap:12px;padding:16px}.speaker-organisation .confirmed-card .speaker-avatar{width:100%;max-width:280px;height:auto;min-height:0;align-self:center}.speaker-organisation .confirmed-card .speaker-info{width:100%;padding:12px 0 0}}
