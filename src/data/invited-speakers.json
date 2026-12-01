@@ -174,9 +174,9 @@
       "profileUrl": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
       "portraitUrl": "/symposium2026/images/speakers/luca-simeoni-refined.jpg",
       "proposedSchedule": {
-        "date": null,
-        "time": null,
-        "note": "Immediately after Stephan Fricke; do not display a date, time or TBA label."
+        "date": "2026-12-08",
+        "time": "10:00",
+        "note": "Shared 10:00–11:00 session with Stephan Fricke followed by Luca Simeoni, per organizer schedule of 1 December 2026."
       },
       "researchNote": null,
       "talkTitle": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation"
@@ -194,8 +194,8 @@
       "portraitUrl": "/symposium2026/images/speakers/fabio-cavaliere-refined.jpg",
       "proposedSchedule": {
         "date": "2026-12-07",
-        "time": null,
-        "note": "Confirmed speaker; time TBA."
+        "time": "14:00",
+        "note": "14:00–15:00; online."
       },
       "researchNote": "Organizer confirmed that this is the neuroscientist Fabio Cavaliere, formerly connected with Magdeburg research institutions.",
       "talkTitle": "Human Biomodels as an alternative to animal models in neuroscience."
@@ -213,9 +213,9 @@
       "talkTitle": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
       "abstract": null,
       "proposedSchedule": {
-        "date": "2026-12-07",
-        "time": "17:30",
-        "note": "17:30–17:50; restored existing programme slot as requested."
+        "date": "2026-12-08",
+        "time": "10:00",
+        "note": "Shared 10:00–11:00 session with Stephan Fricke followed by Luca Simeoni, per organizer schedule of 1 December 2026."
       },
       "sourceUrl": null
     },
@@ -256,6 +256,23 @@
         "note": "Online, 15:30–16:30 CET; 45-minute presentation and 15-minute discussion."
       },
       "sourceUrl": "https://docs.google.com/document/d/1xugZ5_px0iw0MkkSrXiAqIkZS16xJ169IcPTXoir0FU/edit"
+    },
+    {
+      "id": "riccardo-mazzola",
+      "name": "Riccardo Mazzola",
+      "status": "confirmed",
+      "verificationStatus": "organizer-supplied",
+      "affiliation": "TBA",
+      "role": "TBA",
+      "bioNotes": "Biography TBA",
+      "portraitUrl": null,
+      "profileUrl": null,
+      "talkTitle": "Talk title TBA",
+      "proposedSchedule": {
+        "date": "2026-12-08",
+        "time": "13:00",
+        "note": "13:00–14:00; further information pending from organizer."
+      }
     }
   ]
 }

@@ -13,7 +13,7 @@ const speakers = [
     "name": "Dr. Fabio Cavaliere",
     "role": "Senior Researcher · Achucarro Basque Center for Neuroscience",
     "talk": "Human Biomodels as an alternative to animal models in neuroscience.",
-    "date": "7 December 2026 · 14:00–15:00",
+    "date": "7 December 2026 · 14:00–15:00 · Online",
     "confirmed": true,
     "image": "./images/speakers/fabio-cavaliere-refined.jpg",
     "profile": "https://research.science.eus/investigadores/190893/detalle?lang=en",
@@ -46,30 +46,6 @@ const speakers = [
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
-    "id": 8,
-    "name": "Prof. Dr. med. habil. Stephan Fricke",
-    "image": "./images/speakers/stephan-fricke.png",
-    "profile": "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
-    "role": "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
-    "talk": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
-    "date": "7 December 2026 · 17:30–17:50",
-    "confirmed": true,
-    "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research focuses on translating cell and gene therapies, including CAR T-cell therapeutics, into clinical practice.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
-  },
-  {
-    "id": 7,
-    "name": "Prof. Dr. Luca Simeoni",
-    "role": "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
-    "talk": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation",
-    "date": null,
-    "confirmed": true,
-    "image": "./images/speakers/luca-simeoni-refined.jpg",
-    "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
-    "bio": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He studies T-cell signalling, immune-cell activation and therapeutic strategies for modulating immune responses.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
-  },
-  {
     "id": 3,
     "name": "Prof. Dr. rer. nat. Christoph Hoeschen",
     "role": "Head of the Chair of Medical Systems Technology · OVGU",
@@ -79,6 +55,30 @@ const speakers = [
     "image": "./images/speakers/christoph-hoeschen-refined.jpg",
     "profile": "https://www.lms.ovgu.de/lms/en/Group+Members/Head+of+the+group/Prof_+Dr_+rer_+nat_+Christoph+Hoeschen-p-40.html",
     "bio": "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research covers medical imaging, radiation protection and intelligent healthcare systems to improve diagnostic information and patient care.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+  },
+  {
+    "id": 8,
+    "name": "Prof. Dr. med. habil. Stephan Fricke",
+    "image": "./images/speakers/stephan-fricke.png",
+    "profile": "https://knep.med.ovgu.de/gci/en/index.php?id=908&lang=en&site=gci",
+    "role": "Director, Institute of Clinical Immunology and Cell Therapeutics · University Medicine Magdeburg",
+    "talk": "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty",
+    "date": "8 December 2026 · 10:00–11:00 · Shared session",
+    "confirmed": true,
+    "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research focuses on translating cell and gene therapies, including CAR T-cell therapeutics, into clinical practice.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+  },
+  {
+    "id": 7,
+    "name": "Prof. Dr. Luca Simeoni",
+    "role": "Research Group Leader, Institute of Molecular and Clinical Immunology · OVGU",
+    "talk": "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation",
+    "date": "8 December 2026 · 10:00–11:00 · Shared session",
+    "confirmed": true,
+    "image": "./images/speakers/luca-simeoni-refined.jpg",
+    "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
+    "bio": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He studies T-cell signalling, immune-cell activation and therapeutic strategies for modulating immune responses.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
   },
   {
@@ -92,6 +92,18 @@ const speakers = [
     "profile": "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
     "bio": "Danny Schott is a postdoctoral researcher in OVGU’s Virtual and Augmented Reality Group. His work combines interaction design, extended reality and AI to develop immersive learning environments for medical education.",
     "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+  },
+  {
+    "id": 11,
+    "name": "Riccardo Mazzola",
+    "role": "TBA",
+    "talk": "Talk title TBA",
+    "date": "8 December 2026 · 13:00–14:00",
+    "confirmed": true,
+    "image": null,
+    "profile": null,
+    "bio": "Biography TBA",
+    "group": "Affiliation TBA"
   },
   {
     "id": 6,
@@ -136,13 +148,11 @@ const schedule = [
     day: "Day 01", date: "7 December 2026", weekday: "Monday",
     items: [
       { time: "13:00 – 14:00", type: "session", title: "Welcome", speaker: "Prof. Dr.-Ing. Ernesto W. De Luca" },
-      { time: "14:00 – 15:00", type: "talk", title: "Human Biomodels as an alternative to animal models in neuroscience.", speaker: "Dr. Fabio Cavaliere" },
+      { time: "14:00 – 15:00", type: "talk", title: "Human Biomodels as an alternative to animal models in neuroscience.", speaker: "Dr. Fabio Cavaliere · Online" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales", speaker: "Francesco Paolo Casale · Human Technopole / Helmholtz Munich / Technical University of Munich · Online (CET)" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
-      { time: "17:30 – 17:50", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty", speaker: "Prof. Dr. med. habil. Stephan Fricke" },
-      { time: null, type: "talk", title: "Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. Luca Simeoni" },
-      { time: "19:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
+      { time: "17:30 – 18:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
     ]
   },
   {
@@ -150,8 +160,10 @@ const schedule = [
     items: [
       { time: "08:00 – 09:00", type: "break", title: "Welcome Coffee" },
       { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
+      { time: "10:00 – 11:00", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty / Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. med. habil. Stephan Fricke + Prof. Dr. Luca Simeoni" },
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
+      { time: "13:00 – 14:00", type: "talk", title: "Talk title TBA", speaker: "Riccardo Mazzola" },
       { time: "14:00 – 15:00", type: "talk", title: "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?", speaker: "Dipl.-Inf. Lars Dornheim" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "Synthetic therapy as a blue print of how to integrate AI into human-centered processes", speaker: "Celina Messner + Lea Maria Schäfer · HASOMED" },
