@@ -133,7 +133,7 @@ const speakers = [
     "id": 9,
     "name": "Lea Schäfer",
     "group": "HASOMED",
-    "image": null,
+    "image": "./images/speakers/lea-schaefer.png",
     "profile": "https://de.linkedin.com/in/lea-sch%C3%A4fer-1b3894103",
     "role": "Science Officer · HealthyCloud GmbH / HASOMED Tech (HASOMED Group)",
     "talk": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes",
