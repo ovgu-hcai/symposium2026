@@ -119,15 +119,15 @@ const speakers = [
   },
   {
     "id": 9,
-    "name": "Bea Schäfer",
+    "name": "Lea Maria Schäfer",
     "group": "HASOMED",
     "image": null,
     "profile": null,
-    "role": "Role TBA · HASOMED",
+    "role": "Science Officer · HealthyCloud GmbH / HASOMED Tech (HASOMED Group)",
     "talk": "Talk title TBA",
     "date": "8 December 2026 · 15:30–16:30",
     "confirmed": true,
-    "bio": "Biography TBA"
+    "bio": "Lea Maria Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED GmbH group in Germany."
   }
 ];
 
@@ -154,7 +154,7 @@ const schedule = [
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "14:00 – 15:00", type: "talk", title: "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?", speaker: "Dipl.-Inf. Lars Dornheim" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
-      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Celina Messner + Bea Schäfer · HASOMED" },
+      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Celina Messner + Lea Maria Schäfer · HASOMED" },
       { time: "16:30 – 17:30", type: "special", title: "Discussion and Incubator Introduction", speaker: "Innovation Xperience Incubator" }
     ]
   }

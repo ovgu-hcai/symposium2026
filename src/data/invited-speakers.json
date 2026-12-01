@@ -1,6 +1,6 @@
 {
   "publicationPolicy": "Only speakers with status confirmed may be shown on the public website.",
-  "lastReviewed": "2026-11-30",
+  "lastReviewed": "2026-12-01",
   "speakers": [
     {
       "id": "ingo-heyroth",
@@ -15,7 +15,7 @@
       "researchSourceUrl": "https://hasomed.de/fr/rehacom_-_computergestuetzte_neuropsychologische_therapie_18-19-01-2019-2/",
       "portraitUrl": null,
       "proposedSchedule": null,
-      "researchNote": "Organizer message of 27 November 2026 names Celina Messner and Bea Schäfer as the HASOMED speakers instead."
+      "researchNote": "Organizer message of 27 November 2026 names Celina Messner and Lea Maria Schäfer as the HASOMED speakers instead."
     },
     {
       "id": "celina-messner",
@@ -31,9 +31,9 @@
       "proposedSchedule": {
         "date": "2026-12-08",
         "time": "15:30",
-        "note": "Joint HASOMED talk with Bea Schäfer; title TBA."
+        "note": "Joint HASOMED talk with Lea Maria Schäfer; title TBA."
       },
-      "researchNote": "Organizer confirmed Celina Messner and Bea Schäfer as the HASOMED speakers."
+      "researchNote": "Organizer confirmed Celina Messner and Lea Maria Schäfer as the HASOMED speakers."
     },
     {
       "id": "danny-schott",
@@ -219,13 +219,13 @@
       "sourceUrl": null
     },
     {
-      "id": "bea-schaefer",
-      "name": "Bea Schäfer",
+      "id": "lea-maria-schaefer",
+      "name": "Lea Maria Schäfer",
       "status": "confirmed",
       "verificationStatus": "organizer-supplied",
-      "affiliation": "HASOMED",
-      "role": "TBA",
-      "bioNotes": "Biography TBA",
+      "affiliation": "HealthyCloud GmbH / HASOMED Tech (HASOMED GmbH group, Germany)",
+      "role": "Clinical psychologist, researcher, and Science Officer",
+      "bioNotes": "Lea Maria Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED GmbH group in Germany.",
       "portraitUrl": null,
       "profileUrl": null,
       "talkTitle": "Talk title TBA",
@@ -235,7 +235,8 @@
         "time": "15:30",
         "note": "Joint HASOMED talk with Celina Messner; title TBA."
       },
-      "sourceUrl": null
+      "sourceUrl": null,
+      "researchNote": "Name, role and affiliation corrected using information supplied by the organizer on 1 December 2026."
     },
     {
       "id": "francesco-paolo-casale",
