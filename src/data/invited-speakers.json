@@ -15,7 +15,7 @@
       "researchSourceUrl": "https://hasomed.de/fr/rehacom_-_computergestuetzte_neuropsychologische_therapie_18-19-01-2019-2/",
       "portraitUrl": null,
       "proposedSchedule": null,
-      "researchNote": "Organizer message of 27 November 2026 names Celina Messner and Lea Maria Schäfer as the HASOMED speakers instead."
+      "researchNote": "Organizer message of 27 November 2026 names Celina Messner and Lea Schäfer as the HASOMED speakers instead."
     },
     {
       "id": "celina-messner",
@@ -31,9 +31,9 @@
       "proposedSchedule": {
         "date": "2026-12-08",
         "time": "15:30",
-        "note": "Joint HASOMED talk with Lea Maria Schäfer; shared presentation."
+        "note": "Joint HASOMED talk with Lea Schäfer; shared presentation."
       },
-      "researchNote": "Organizer confirmed Celina Messner and Lea Maria Schäfer as the HASOMED speakers.",
+      "researchNote": "Organizer confirmed Celina Messner and Lea Schäfer as the HASOMED speakers.",
       "talkTitle": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes"
     },
     {
@@ -221,14 +221,14 @@
     },
     {
       "id": "lea-maria-schaefer",
-      "name": "Lea Maria Schäfer",
+      "name": "Lea Schäfer",
       "status": "confirmed",
       "verificationStatus": "organizer-supplied",
       "affiliation": "HealthyCloud GmbH / HASOMED Tech (HASOMED GmbH group, Germany)",
       "role": "Clinical psychologist, researcher, and Science Officer",
-      "bioNotes": "Lea Maria Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED GmbH group in Germany.",
+      "bioNotes": "Lea Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED Group. Her joint talk with Celina Messner explores synthetic therapy as a blueprint for integrating AI into human-centered processes.",
       "portraitUrl": null,
-      "profileUrl": null,
+      "profileUrl": "https://de.linkedin.com/in/lea-sch%C3%A4fer-1b3894103",
       "talkTitle": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes",
       "abstract": null,
       "proposedSchedule": {
