@@ -31,9 +31,10 @@
       "proposedSchedule": {
         "date": "2026-12-08",
         "time": "15:30",
-        "note": "Joint HASOMED talk with Lea Maria Schäfer; title TBA."
+        "note": "Joint HASOMED talk with Lea Maria Schäfer; shared presentation."
       },
-      "researchNote": "Organizer confirmed Celina Messner and Lea Maria Schäfer as the HASOMED speakers."
+      "researchNote": "Organizer confirmed Celina Messner and Lea Maria Schäfer as the HASOMED speakers.",
+      "talkTitle": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes"
     },
     {
       "id": "danny-schott",
@@ -228,12 +229,12 @@
       "bioNotes": "Lea Maria Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED GmbH group in Germany.",
       "portraitUrl": null,
       "profileUrl": null,
-      "talkTitle": "Talk title TBA",
+      "talkTitle": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes",
       "abstract": null,
       "proposedSchedule": {
         "date": "2026-12-08",
         "time": "15:30",
-        "note": "Joint HASOMED talk with Celina Messner; title TBA."
+        "note": "Joint HASOMED talk with Celina Messner; shared presentation."
       },
       "sourceUrl": null,
       "researchNote": "Name, role and affiliation corrected using information supplied by the organizer on 1 December 2026."

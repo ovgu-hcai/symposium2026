@@ -111,7 +111,7 @@ const speakers = [
     "image": "./images/speakers/celina-messner.png",
     "profile": "https://de.linkedin.com/in/celinamessner",
     "role": "Head of Product, Conversational AI · HealthyCloud GmbH (HASOMED Group)",
-    "talk": "Talk title TBA",
+    "talk": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes",
     "date": "8 December 2026 · 15:30–16:30",
     "confirmed": true,
     "bio": "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on developing conversational AI solutions for therapy and patient care.",
@@ -124,7 +124,7 @@ const speakers = [
     "image": null,
     "profile": null,
     "role": "Science Officer · HealthyCloud GmbH / HASOMED Tech (HASOMED Group)",
-    "talk": "Talk title TBA",
+    "talk": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes",
     "date": "8 December 2026 · 15:30–16:30",
     "confirmed": true,
     "bio": "Lea Maria Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED GmbH group in Germany."
@@ -154,7 +154,7 @@ const schedule = [
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "14:00 – 15:00", type: "talk", title: "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?", speaker: "Dipl.-Inf. Lars Dornheim" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
-      { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Celina Messner + Lea Maria Schäfer · HASOMED" },
+      { time: "15:30 – 16:30", type: "talk", title: "Synthetic therapy as a blue print of how to integrate AI into human-centered processes", speaker: "Celina Messner + Lea Maria Schäfer · HASOMED" },
       { time: "16:30 – 17:30", type: "special", title: "Discussion and Incubator Introduction", speaker: "Innovation Xperience Incubator" }
     ]
   }
