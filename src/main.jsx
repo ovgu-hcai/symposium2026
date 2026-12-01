@@ -97,7 +97,7 @@ const speakers = [
     "id": 6,
     "name": "Dipl.-Inf. Lars Dornheim",
     "role": "Founder · Dornheim Medical Images GmbH",
-    "talk": "Talk title TBA",
+    "talk": "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?",
     "date": "8 December 2026 · 14:00–15:00",
     "confirmed": true,
     "image": "./images/speakers/lars-dornheim-refined.jpg",
@@ -152,7 +152,7 @@ const schedule = [
       { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
-      { time: "14:00 – 15:00", type: "talk", title: "Talk title TBA", speaker: "Dipl.-Inf. Lars Dornheim" },
+      { time: "14:00 – 15:00", type: "talk", title: "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?", speaker: "Dipl.-Inf. Lars Dornheim" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "Talk title TBA", speaker: "Celina Messner + Bea Schäfer · HASOMED" },
       { time: "16:30 – 17:30", type: "special", title: "Discussion and Incubator Introduction", speaker: "Innovation Xperience Incubator" }
