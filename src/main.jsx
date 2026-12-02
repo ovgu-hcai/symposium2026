@@ -152,7 +152,7 @@ const schedule = [
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales", speaker: "Francesco Paolo Casale · Human Technopole / Helmholtz Munich / Technical University of Munich · Online (CET)" },
       { time: "16:30 – 17:30", type: "talk", title: "Machine learning to understand nerve health status", speaker: "Prof. Dr. med. Peter Mertens" },
-      { time: "17:30 – 18:30", type: "special", title: "Incubator Get-Together Party", speaker: "For invited speakers" }
+      { time: "17:30 – 18:30", type: "special", title: "Meet and Greet", speaker: "For invited speakers" }
     ]
   },
   {
