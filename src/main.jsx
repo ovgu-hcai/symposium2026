@@ -371,8 +371,6 @@ function Partners() {
   const partners = [
     { name: "Human-Centred Artificial Intelligence, OVGU", href: "https://www.hcai.ovgu.de/", image: "./images/partners/hcai.png" },
     { name: "Otto von Guericke University Magdeburg", href: "https://www.ovgu.de/", image: "./images/partners/ovgu.png" },
-    { name: "Experimentelle Fabrik Magdeburg", href: "https://www.exfa.de/", image: "./images/partners/experimentelle-fabrik.png" },
-    { name: "Investitionsbank Sachsen-Anhalt", href: "https://www.ib-sachsen-anhalt.de/de/", image: "./images/partners/investitionsbank.png" },
     { name: "Università degli Studi Guglielmo Marconi", href: "https://www.unimarconi.it/", image: "./images/partners/unimarconi.webp" },
     { name: "Leibniz-Institut für Bildungsmedien | Georg-Eckert-Institut", href: "https://www.gei.de/", image: "./images/partners/gei.jpg", logoClass: "partner-logo--gei" }
   ];
