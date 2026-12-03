@@ -286,7 +286,7 @@ function Hero() {
             <span>HC</span><span className="ai-word">AI</span>
           </div>
           <div className="symposium-line"><span>Symposium</span><b>2026</b></div>
-          <p>Where people, intelligence, and possibility meet.</p>
+          <p>AI in Healthcare – Innovation with a Human Focus.</p>
         </motion.div>
 
         <motion.div className="magdeburg-scene" initial={{ opacity: 0, y: 45 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .35, duration: 1.15, ease: [.16, 1, .3, 1] }} aria-hidden="true">
