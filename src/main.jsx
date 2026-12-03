@@ -49,7 +49,7 @@ const speakers = [
     "id": 3,
     "name": "Prof. Dr. rer. nat. Christoph Hoeschen",
     "role": "Head of the Chair of Medical Systems Technology · OVGU",
-    "talk": "Talk title TBA",
+    "talk": "AI in medical imaging and diagnostics – opportunities and challenges with respect to patient care and safety",
     "date": "8 December 2026 · 09:00–10:00",
     "confirmed": true,
     "image": "./images/speakers/christoph-hoeschen-refined.jpg",
@@ -159,7 +159,7 @@ const schedule = [
     day: "Day 02", date: "8 December 2026", weekday: "Tuesday",
     items: [
       { time: "08:00 – 09:00", type: "break", title: "Welcome Coffee" },
-      { time: "09:00 – 10:00", type: "talk", title: "Talk title TBA", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
+      { time: "09:00 – 10:00", type: "talk", title: "AI in medical imaging and diagnostics – opportunities and challenges with respect to patient care and safety", speaker: "Prof. Dr. rer. nat. Christoph Hoeschen" },
       { time: "10:00 – 11:00", type: "talk", title: "Human-Centered AI in CAR T-Cell Therapy: Supporting Clinical Decisions Under Uncertainty / Inside the CAR T Cell: From Activation to Function with AI-Assisted Hypothesis Generation", speaker: "Prof. Dr. med. habil. Stephan Fricke + Prof. Dr. Luca Simeoni" },
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
