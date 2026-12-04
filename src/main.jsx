@@ -26,7 +26,7 @@ const speakers = [
     "group": "Human Technopole / Helmholtz Munich / Technical University of Munich",
     "role": "Senior Research Group Leader · Human Technopole; Principal Investigator · Helmholtz Munich",
     "affiliations": "Human Technopole, Milan, Italy · Helmholtz Munich, Munich, Germany · Faculty of Informatics, Technical University of Munich, Garching, Germany",
-    "image": null,
+    "image": "https://www.pioneercampus.org/fileadmin/_processed_/8/6/csm_Casale_Portrait_d8e1b6bff1.png",
     "talk": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
     "date": "7 December 2026 · 15:30–16:30 CET · Online",
     "confirmed": true,
@@ -515,12 +515,12 @@ function Venue() {
         <FadeIn className="venue-visual">
           <div className="map-grid" /><div className="map-glow" />
           <div className="pin"><span><MapPin /></span><i /></div>
-          <div className="location-card glass"><small>52.1404° N · 11.6447° E</small><strong>Experimentelle Fabrik</strong><span>Sandtorstraße 23 · Magdeburg</span></div>
+          <div className="location-card glass"><small>52.1404° N · 11.6447° E</small><strong>Experimentelle Fabrik</strong><span>Innovation Xperience Incubator · Sandtorstraße 23 · Magdeburg</span></div>
         </FadeIn>
         <FadeIn className="venue-copy" delay={.12}>
           <span className="kicker">04 · The place</span>
           <h2>Ideas need<br /><em>room to meet.</em></h2>
-          <p>Join us at the Experimentelle Fabrik—an innovation landmark beside the Elbe and at the heart of Otto von Guericke University’s research campus.</p>
+          <p>Join us at the Innovation Xperience Incubator in the Experimentelle Fabrik—an innovation landmark beside the Elbe and at the heart of Otto von Guericke University’s research campus.</p>
           <a className="text-link" href="https://maps.google.com/?q=Sandtorstr.+23,+39106+Magdeburg" target="_blank" rel="noreferrer">Open in Maps <ExternalLink size={16} /></a>
           <div className="help-card glass"><span className="help-icon"><Mail /></span><div><small>Need help?</small><h3>Contact Het Darshan Mehta</h3><a href="mailto:het.mehta@ovgu.de">het.mehta@ovgu.de <ArrowRight size={14} /></a></div></div>
         </FadeIn>
