@@ -281,7 +281,7 @@ function Hero() {
       <div className="hero-grid" aria-hidden="true" />
       <div className="container hero-inner hero-identity">
         <motion.div className="hero-lockup" initial={{ opacity: 0, y: 35 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, ease: [.16, 1, .3, 1] }}>
-          <div className="hero-overline"><span /> Human-centred artificial intelligence <span /></div>
+          <div className="hero-overline"><span /> 4th Human-centred artificial intelligence symposium <span /></div>
           <div className="hcai-word" aria-label="HCAI">
             <span>HC</span><span className="ai-word">AI</span>
           </div>
