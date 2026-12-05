@@ -26,7 +26,7 @@ const speakers = [
     "group": "Human Technopole / Helmholtz Munich / Technical University of Munich",
     "role": "Senior Research Group Leader · Human Technopole; Principal Investigator · Helmholtz Munich",
     "affiliations": "Human Technopole, Milan, Italy · Helmholtz Munich, Munich, Germany · Faculty of Informatics, Technical University of Munich, Garching, Germany",
-    "image": "https://www.pioneercampus.org/fileadmin/_processed_/8/6/csm_Casale_Portrait_d8e1b6bff1.png",
+    "image": "./images/speakers/francesco-paolo-casale.png",
     "talk": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
     "date": "7 December 2026 · 15:30–16:30 CET · Online",
     "confirmed": true,
@@ -374,7 +374,8 @@ function Partners() {
     { name: "Università degli Studi Guglielmo Marconi", href: "https://www.unimarconi.it/", image: "./images/partners/unimarconi.webp" },
     { name: "Leibniz-Institut für Bildungsmedien | Georg-Eckert-Institut", href: "https://www.gei.de/", image: "./images/partners/gei.jpg", logoClass: "partner-logo--gei" },
     { name: "Experimentelle Fabrik Magdeburg", href: "https://www.exfa.de/", image: "./images/partners/experimentelle-fabrik.png" },
-    { name: "Investitionsbank Sachsen-Anhalt", href: "https://www.ib-sachsen-anhalt.de/de/", image: "./images/partners/investitionsbank.png" }
+    { name: "Investitionsbank Sachsen-Anhalt", href: "https://www.ib-sachsen-anhalt.de/de/", image: "./images/partners/investitionsbank.png" },
+    { name: "Sachsen-Anhalt and European Union (EFRE)", href: "https://europa.sachsen-anhalt.de/europapolitik/eu-foerderprogramme", image: "./images/partners/sachsen-anhalt-eu-efre.webp" }
   ];
   return (
     <section className="partner-band" aria-label="Partners and supporters">
