@@ -374,6 +374,7 @@ function Partners() {
     { name: "Otto von Guericke University Magdeburg", href: "https://www.ovgu.de/", image: "./images/partners/ovgu.png" },
     { name: "Università degli Studi Guglielmo Marconi", href: "https://www.unimarconi.it/", image: "./images/partners/unimarconi.webp" },
     { name: "Leibniz-Institut für Bildungsmedien | Georg-Eckert-Institut", href: "https://www.gei.de/", image: "./images/partners/gei.jpg", logoClass: "partner-logo--gei" },
+    { name: "Innovation Xperience Incubator", href: "https://www.innovationxperience.eu/", image: "./images/partners/innovation-xperience.png" },
     { name: "Experimentelle Fabrik Magdeburg", href: "https://www.exfa.de/", image: "./images/partners/experimentelle-fabrik.png" },
     { name: "Investitionsbank Sachsen-Anhalt", href: "https://www.ib-sachsen-anhalt.de/de/", image: "./images/partners/investitionsbank.png" },
     { name: "Sachsen-Anhalt and European Union (EFRE)", href: "https://europa.sachsen-anhalt.de/europapolitik/eu-foerderprogramme", image: "./images/partners/sachsen-anhalt-eu-efre.webp" }
