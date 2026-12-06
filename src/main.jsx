@@ -17,8 +17,9 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/fabio-cavaliere-refined.jpg",
     "profile": "https://research.science.eus/investigadores/190893/detalle?lang=en",
-    "bio": "Fabio Cavaliere is a neuroscientist at the Achucarro Basque Center for Neuroscience. He studies neurodegeneration and uses human biomodels and brain organoids to investigate disease mechanisms and therapeutic possibilities.",
-    "group": "Achucarro Basque Center for Neuroscience"
+    "bio": "Fabio Cavaliere is a senior researcher at the Achucarro Basque Center for Neuroscience and is affiliated with the Basque Biomodels Platform for Human Research in Leioa, Spain. He uses human brain models to investigate neurodegeneration.",
+    "group": "Achucarro Basque Center for Neuroscience",
+    "abstract": "Human brain organoids and microphysiological systems can help researchers study aspects of neurological disease that animal models capture imperfectly. This talk uses examples from Parkinson’s disease and brain ageing to discuss their potential and limitations, including cellular maturity and reproducibility."
   },
   {
     "id": 10,
@@ -30,8 +31,10 @@ const speakers = [
     "talk": "AI in Human Genetics: Linking Genetic Variation to Phenotypes Across Scales",
     "date": "7 December 2026 · 15:30–16:30 CET · Online",
     "confirmed": true,
-    "bio": "Paolo Casale is a Senior Research Group Leader at Human Technopole and a Principal Investigator at Helmholtz Munich. He develops AI methods combining human genetics and multimodal biological data to study disease mechanisms.",
-    "source": "https://docs.google.com/document/d/1xugZ5_px0iw0MkkSrXiAqIkZS16xJ169IcPTXoir0FU/edit"
+    "bio": "Paolo Casale leads research groups at Human Technopole and Helmholtz Munich and is affiliated with the Technical University of Munich. He develops AI methods that integrate human genetics and multimodal biological data. He holds a PhD from the University of Cambridge and EMBL-EBI.",
+    "source": "https://docs.google.com/document/d/1xugZ5_px0iw0MkkSrXiAqIkZS16xJ169IcPTXoir0FU/edit",
+    "abstract": "This talk shows how AI can measure traits from histology and retinal images and link them to genetic variation. It also introduces RisQ, a framework that learns shared patterns of disease risk from biobank data to support prediction and genetic discovery.",
+    "profile": "https://humantechnopole.it/en/people/francesco-paolo-casale/"
   },
   {
     "id": 5,
@@ -42,8 +45,9 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/peter-mertens-refined.jpg",
     "profile": "https://www.ovgu.de/Mertens.html",
-    "bio": "Peter Mertens directs the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg. His team combines machine learning and sensor-based decision support to assess nerve health and predict frailty.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+    "bio": "Peter Mertens has directed the Clinic of Nephrology, Hypertension, Diabetes and Endocrinology at University Hospital Magdeburg since 2009. His team develops clinical decision support using machine learning and sensor data to study nerve health and frailty.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg",
+    "abstract": "The talk explores how foot-sensor data and machine learning can help detect nerve damage. It draws on the team’s work with a gamified platform to assess nerve health and cognition and predict frailty."
   },
   {
     "id": 3,
@@ -55,7 +59,8 @@ const speakers = [
     "image": "./images/speakers/christoph-hoeschen-refined.jpg",
     "profile": "https://www.lms.ovgu.de/lms/en/Group+Members/Head+of+the+group/Prof_+Dr_+rer_+nat_+Christoph+Hoeschen-p-40.html",
     "bio": "Christoph Hoeschen leads the Chair of Medical Systems Technology at OVGU. His research covers medical imaging, radiation protection and intelligent healthcare systems to improve diagnostic information and patient care.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg",
+    "abstract": "The talk considers how AI can improve the information clinicians obtain from medical images. It also addresses the challenges of introducing AI into diagnostic workflows while protecting patient care and safety."
   },
   {
     "id": 8,
@@ -67,7 +72,8 @@ const speakers = [
     "date": "8 December 2026 · 10:00–11:00 · Shared session",
     "confirmed": true,
     "bio": "Stephan Fricke directs the Institute of Clinical Immunology and Cell Therapeutics at University Medicine Magdeburg. His research focuses on translating cell and gene therapies, including CAR T-cell therapeutics, into clinical practice.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg",
+    "abstract": "The talk explores how human-centered AI can support clinical decisions in CAR T-cell therapy. It focuses on how care teams can interpret available information and exercise judgment under uncertainty."
   },
   {
     "id": 7,
@@ -78,8 +84,9 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/luca-simeoni-refined.jpg",
     "profile": "https://forschung-sachsen-anhalt.de/pl/simeoni-82434",
-    "bio": "Luca Simeoni leads a research group at OVGU’s Institute of Clinical Immunology and Cell Therapeutics. He studies T-cell signalling, immune-cell activation and therapeutic strategies for modulating immune responses.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+    "bio": "Luca Simeoni leads a research group at Otto von Guericke University Magdeburg. He studies T-cell signalling, immune-cell activation and therapeutic strategies for modulating immune responses.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg",
+    "abstract": "The talk examines how CAR T-cell activation relates to cell function. It considers how AI can help researchers identify patterns and formulate hypotheses for experimental investigation."
   },
   {
     "id": 2,
@@ -90,8 +97,9 @@ const speakers = [
     "confirmed": true,
     "image": "./images/speakers/danny-schott-refined.jpg",
     "profile": "https://www.var.ovgu.de/lab_member/dr-danny-schott/",
-    "bio": "Danny Schott is a postdoctoral researcher in OVGU’s Virtual and Augmented Reality Group. His work combines interaction design, extended reality and AI to develop immersive learning environments for medical education.",
-    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg"
+    "bio": "Danny Schott is a postdoctoral researcher in the Virtual and Augmented Reality Group at Otto von Guericke University Magdeburg. He combines interaction design, extended reality and AI for medical education. His doctorate on immersive medical education received the faculty’s Best Dissertation Award.",
+    "group": "Otto von Guericke University Magdeburg / University Medicine Magdeburg",
+    "abstract": "Drawing on work with medical educators and students, the talk follows the development of immersive anatomy learning and a knowledge-grounded conversational agent. It examines how voice, role, appearance and turn-taking shape presence, agency and trust in medical VR."
   },
   {
     "id": 11,
@@ -101,9 +109,10 @@ const speakers = [
     "date": "8 December 2026 · 13:00–14:00",
     "confirmed": true,
     "image": "./images/speakers/riccardo-mazzola.jpg",
-    "profile": null,
-    "bio": "Riccardo Mazzola presents a Virtual Coach for amateur endurance athletes, developed at Università Guglielmo Marconi’s Interdisciplinary Centre for AI Applications in Rome. The project combines wearable and sweat-biosensor data with physiological validation and explainable AI, keeping coaches in control of final decisions.",
-    "group": "Università Guglielmo Marconi"
+    "profile": "https://www.linkedin.com/in/riccardo-mazzola/",
+    "bio": "Riccardo Mazzola presents the Virtual Coach project from the Interdisciplinary Centre for AI Applications at Università Guglielmo Marconi in Rome. It brings together biosensor data, physiological validation and explainable AI for amateur endurance coaching.",
+    "group": "Università Guglielmo Marconi",
+    "abstract": "The talk presents a virtual coach that combines wearable and sweat-biosensor data. It covers how the team validates sensor readings, models fatigue and recovery with interpretable measures, and explains results so coaches can make the final decision."
   },
   {
     "id": 6,
@@ -115,7 +124,8 @@ const speakers = [
     "image": "./images/speakers/lars-dornheim-refined.jpg",
     "profile": "https://www.dornheim.tech/en/about.html",
     "bio": "Lars Dornheim is a computer scientist and founder of Dornheim Medical Images. His work combines medical image analysis, AI and interactive 3D visualization to develop software for research and clinical decision support.",
-    "group": "Dornheim Medical Images GmbH"
+    "group": "Dornheim Medical Images GmbH",
+    "abstract": "The talk examines what AI can already do in medical image segmentation for digital twins. It asks where challenges remain in creating usable 3D representations for research and clinical decision support."
   },
   {
     "id": 1,
@@ -127,7 +137,8 @@ const speakers = [
     "date": "8 December 2026 · 15:30–16:30",
     "confirmed": true,
     "bio": "Celina Messner is Head of Product for Conversational AI at HealthyCloud GmbH, part of the HASOMED Group. Her work focuses on developing conversational AI solutions for therapy and patient care.",
-    "group": "HASOMED"
+    "group": "HASOMED",
+    "abstract": "This joint talk uses synthetic therapy to explore how conversational AI can fit into human-centered workflows. It brings together product design and clinical psychology to consider the needs of patients and care teams."
   },
   {
     "id": 9,
@@ -139,7 +150,8 @@ const speakers = [
     "talk": "Synthetic therapy as a blue print of how to integrate AI into human-centered processes",
     "date": "8 December 2026 · 15:30–16:30",
     "confirmed": true,
-    "bio": "Lea Schäfer is a clinical psychologist, researcher, and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED Group. Her joint talk with Celina Messner explores synthetic therapy as a blueprint for integrating AI into human-centered processes."
+    "bio": "Lea Schäfer is a clinical psychologist, researcher and Science Officer at HealthyCloud GmbH / HASOMED Tech, part of the HASOMED Group. She brings a clinical psychology perspective to the joint talk on synthetic therapy.",
+    "abstract": "This joint talk uses synthetic therapy to explore how conversational AI can fit into human-centered workflows. It brings together product design and clinical psychology to consider the needs of patients and care teams."
   }
 ];
 
@@ -427,7 +439,7 @@ function Speakers() {
       <div className="container">
         <FadeIn className="section-intro row">
           <div><span className="kicker">2026 speakers</span><h2>Meet the voices<br /><em>shaping the conversation.</em></h2></div>
-          <p>Meet the confirmed speakers joining HCAI Symposium 2026. Additional voices and talk details will be announced soon.</p>
+          <p>Explore the speakers and talks at HCAI Symposium 2026.</p>
         </FadeIn>
         <div className="speaker-groups">
           {[...new Set(speakers.map(speaker => speaker.group))].map(group => (
@@ -446,7 +458,8 @@ function Speakers() {
                       {speaker.affiliations && <p className="speaker-affiliations">{speaker.affiliations}</p>}
                       <p className="speaker-bio">{speaker.bio || "Biography TBA"}</p>
                       <div className="talk-title">{speaker.talk || "Talk title TBA"}</div>
-                      {speaker.profile && <a className="speaker-profile" href={speaker.profile} target="_blank" rel="noreferrer">Official profile <ExternalLink size={13} /></a>}
+                      <div className="talk-abstract"><h4>Talk overview</h4><p>{speaker.abstract}</p></div>
+                      {speaker.profile && <a className="speaker-profile" href={speaker.profile} target="_blank" rel="noreferrer">Speaker profile <ExternalLink size={13} /></a>}
                     </div>
                   </FadeIn>
                 ))}
