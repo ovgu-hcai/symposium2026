@@ -178,10 +178,6 @@ footer{padding:70px 0 25px;position:relative;z-index:2}.footer-top{display:flex;
 .speaker-organisation-title{margin:0 0 24px;color:#9ce8e3;font-size:16px;line-height:1.6;font-weight:600;overflow-wrap:anywhere}
 .confirmed-card .speaker-photo-blank{background:transparent!important;border:1px solid var(--line);box-shadow:none}
 .speaker-photo-blank:before,.speaker-photo-blank:after{display:none!important}
-.talk-abstract{margin-top:20px;color:#9ca8ba;font-size:13px;line-height:1.8}
-.talk-abstract h4{margin:0 0 5px;color:#9ce8e3;font-size:13px}
-.talk-abstract p{margin:0}
-.talk-abstract p,.speaker-bio{white-space:pre-line}
 @media(max-width:700px){.speaker-organisation{padding:14px;border-radius:18px}.speaker-organisation-title{font-size:14px}}
 
 /* One portrait frame and crop for every speaker, including narrow screens. */
@@ -193,3 +189,4 @@ footer{padding:70px 0 25px;position:relative;z-index:2}.footer-top{display:flex;
 .speaker-organisation .confirmed-card .speaker-date{flex-wrap:wrap;line-height:1.6}
 @media(max-width:900px){.speaker-organisation .confirmed-card{grid-template-columns:220px minmax(0,1fr)}}
 @media(max-width:700px){.speaker-organisation .confirmed-card{display:flex;flex-direction:column;gap:12px;padding:16px}.speaker-organisation .confirmed-card .speaker-avatar{width:100%;max-width:280px;height:auto;min-height:0;align-self:center}.speaker-organisation .confirmed-card .speaker-info{width:100%;padding:12px 0 0}}
+.speaker-bio{white-space:pre-line}
