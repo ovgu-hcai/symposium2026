@@ -111,11 +111,23 @@ const speakers = [
     "name": "Dipl.-Inf. Lars Dornheim",
     "role": "Founder · Dornheim Medical Images GmbH",
     "talk": "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?",
-    "date": "8 December 2026 · 14:00–15:00",
+    "date": "8 December 2026 · 14:00–15:00 · Joint talk with Jana Dornheim",
     "confirmed": true,
     "image": "./images/speakers/lars-dornheim-refined.jpg",
     "profile": "https://www.dornheim.tech/en/about.html",
     "bio": "Lars Dornheim is a computer scientist and founder of Dornheim Medical Images. His work combines medical image analysis, AI and interactive 3D visualization to develop software for research and clinical decision support.",
+    "group": "Dornheim Medical Images GmbH"
+  },
+  {
+    "id": 12,
+    "name": "Dipl.-Ing. Jana Dornheim",
+    "role": "Co-founder, Strategy, Design and Usability · Dornheim Medical Images GmbH",
+    "talk": "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?",
+    "date": "8 December 2026 · 14:00–15:00 · Joint talk with Lars Dornheim",
+    "confirmed": true,
+    "image": "./images/speakers/jana-dornheim.jpg",
+    "profile": "https://www.dornheim-medical-images.com/en/about.html",
+    "bio": "Jana Dornheim co-founded Dornheim Medical Images, where she leads strategy, design and usability. She studied computational visualistics and researched medical visualization in collaboration with physicians. Her work focuses on making complex medical imaging tools easier to use.",
     "group": "Dornheim Medical Images GmbH"
   },
   {
@@ -165,7 +177,7 @@ const schedule = [
       { time: "11:00 – 12:00", type: "talk", title: "Talking Hearts and Virtual Colleagues: Designing AI-Enhanced Medical VR with Learners and Educators", speaker: "Dr. Danny Schott" },
       { time: "12:00 – 13:00", type: "break", title: "Lunch Break" },
       { time: "13:00 – 14:00", type: "talk", title: "Keeping the Human in the Loop: Designing a Trustworthy Virtual Coach from Wearable and Sweat-Biosensor Data", speaker: "Riccardo Mazzola" },
-      { time: "14:00 – 15:00", type: "talk", title: "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?", speaker: "Dipl.-Inf. Lars Dornheim" },
+      { time: "14:00 – 15:00", type: "talk", title: "Digital Twins in Medicine – Has AI Already Solved the Segmentation Problem?", speaker: "Dipl.-Inf. Lars Dornheim + Dipl.-Ing. Jana Dornheim" },
       { time: "15:00 – 15:30", type: "break", title: "Coffee Break" },
       { time: "15:30 – 16:30", type: "talk", title: "Synthetic therapy as a blue print of how to integrate AI into human-centered processes", speaker: "Celina Messner + Lea Schäfer · HASOMED" },
       { time: "16:30 – 17:30", type: "special", title: "Discussion and Incubator Introduction", speaker: "Innovation Xperience Incubator" }
